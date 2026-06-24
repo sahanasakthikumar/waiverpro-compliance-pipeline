@@ -1,0 +1,14 @@
+[2026-06-24 21:12:34] ============================================================
+[2026-06-24 21:12:34] Starting route export
+[2026-06-24 21:12:34] ============================================================
+[2026-06-24 21:12:34] Loading: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\guidelines_parsed.json
+[2026-06-24 21:12:34]   URLs from guidelines: 13
+[2026-06-24 21:12:34] Loading: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\live_ui_extracted.json
+[2026-06-24 21:12:34]   URLs from live UI:    14
+[2026-06-24 21:12:34]   Total unique routes:  14
+[2026-06-24 21:12:34]   Real pages:           13
+[2026-06-24 21:12:34]   Pseudo-URLs (#hash):  1
+[2026-06-24 21:12:34] ✅ JSON saved: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\routes_discovered.json
+[2026-06-24 21:12:34] ✅ Markdown saved: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\routes_discovered.md
+[2026-06-24 21:12:34] 
+Done. 14 routes exported (1 pseudo-URLs).

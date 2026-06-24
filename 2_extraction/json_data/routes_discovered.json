@@ -1,0 +1,106 @@
+{
+  "exported_at": "2026-06-24T21:12:34.614737",
+  "total_routes": 14,
+  "real_pages": 13,
+  "pseudo_urls": 1,
+  "routes": [
+    {
+      "page_url": "/",
+      "auth_required": false,
+      "type": "real",
+      "in_guidelines": true,
+      "in_live_ui": true
+    },
+    {
+      "page_url": "/dashboard/action-items",
+      "auth_required": true,
+      "type": "real",
+      "in_guidelines": true,
+      "in_live_ui": true
+    },
+    {
+      "page_url": "/dashboard/announcements",
+      "auth_required": true,
+      "type": "real",
+      "in_guidelines": true,
+      "in_live_ui": true
+    },
+    {
+      "page_url": "/dashboard/contact",
+      "auth_required": true,
+      "type": "real",
+      "in_guidelines": true,
+      "in_live_ui": true
+    },
+    {
+      "page_url": "/dashboard/facilities",
+      "auth_required": true,
+      "type": "real",
+      "in_guidelines": true,
+      "in_live_ui": true
+    },
+    {
+      "page_url": "/dashboard/faqs",
+      "auth_required": true,
+      "type": "real",
+      "in_guidelines": true,
+      "in_live_ui": true
+    },
+    {
+      "page_url": "/dashboard/my-applications",
+      "auth_required": true,
+      "type": "real",
+      "in_guidelines": true,
+      "in_live_ui": true
+    },
+    {
+      "page_url": "/dashboard/settings",
+      "auth_required": true,
+      "type": "real",
+      "in_guidelines": true,
+      "in_live_ui": true
+    },
+    {
+      "page_url": "/dashboard/tickets",
+      "auth_required": true,
+      "type": "real",
+      "in_guidelines": true,
+      "in_live_ui": true
+    },
+    {
+      "page_url": "/dashboard/tickets#new-ticket-panel",
+      "auth_required": true,
+      "type": "pseudo",
+      "in_guidelines": true,
+      "in_live_ui": true
+    },
+    {
+      "page_url": "/dashboard/user-management",
+      "auth_required": true,
+      "type": "real",
+      "in_guidelines": false,
+      "in_live_ui": true
+    },
+    {
+      "page_url": "/login",
+      "auth_required": false,
+      "type": "real",
+      "in_guidelines": true,
+      "in_live_ui": true
+    },
+    {
+      "page_url": "/privacy",
+      "auth_required": false,
+      "type": "real",
+      "in_guidelines": true,
+      "in_live_ui": true
+    },
+    {
+      "page_url": "/terms",
+      "auth_required": false,
+      "type": "real",
+      "in_guidelines": true,
+      "in_live_ui": true
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+[2026-06-23 11:01:22] Loading guidelines_parsed.json for patching...
+[2026-06-23 11:01:22]   Removed: RULE-117 | /privacy | footer | 'Privacy Policy'
+[2026-06-23 11:01:22]   Removed: RULE-118 | /privacy | footer | 'Terms of Service'
+[2026-06-23 11:01:22] Removed 2 redundant rule(s). 120 -> 118 rules.
+[2026-06-23 11:01:22] ✅ Patched file saved: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\guidelines_parsed.json
+[2026-06-23 11:01:22]    Final rule count: 118

@@ -1,0 +1,744 @@
+[2026-06-23 11:06:37] Reading Groq API key...
+[2026-06-23 11:06:37] API key loaded ✅
+[2026-06-23 11:06:37] Loading guidelines: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\guidelines_parsed.json
+[2026-06-23 11:06:37] Loaded 117 guideline rules ✅
+[2026-06-23 11:06:37] Loading live UI data: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\live_ui_extracted.json
+[2026-06-23 11:06:37] Loaded 14 live pages ✅
+[2026-06-23 11:06:37] Guideline rules span 13 unique URLs
+[2026-06-23 11:06:37] Live UI data spans 14 unique URLs
+[2026-06-23 11:06:37] 
+Comparing page: / (8 rules)
+[2026-06-23 11:06:39]   ✅ 8 rules compared — 1 discrepancies found
+[2026-06-23 11:06:40] 
+Comparing page: /login (3 rules)
+[2026-06-23 11:06:41]   ✅ 3 rules compared — 1 discrepancies found
+[2026-06-23 11:06:42] 
+Comparing page: /dashboard/my-applications (40 rules)
+[2026-06-23 11:07:28]   ✅ 40 rules compared — 2 discrepancies found
+[2026-06-23 11:07:29] 
+Comparing page: /dashboard/facilities (14 rules)
+[2026-06-23 11:08:16]   ✅ 14 rules compared — 1 discrepancies found
+[2026-06-23 11:08:17] 
+Comparing page: /dashboard/action-items (10 rules)
+[2026-06-23 11:08:33]   ✅ 10 rules compared — 0 discrepancies found
+[2026-06-23 11:08:34] 
+Comparing page: /dashboard/announcements (8 rules)
+[2026-06-23 11:08:36]   ✅ 8 rules compared — 2 discrepancies found
+[2026-06-23 11:08:37] 
+Comparing page: /dashboard/faqs (2 rules)
+[2026-06-23 11:08:59]   ✅ 2 rules compared — 1 discrepancies found
+[2026-06-23 11:09:00] 
+Comparing page: /dashboard/tickets (7 rules)
+[2026-06-23 11:09:32]   ✅ 7 rules compared — 4 discrepancies found
+[2026-06-23 11:09:33] 
+Comparing page: /dashboard/tickets#new-ticket-panel (3 rules)
+[2026-06-23 11:09:34]   ✅ 3 rules compared — 0 discrepancies found
+[2026-06-23 11:09:35] 
+Comparing page: /dashboard/contact (6 rules)
+[2026-06-23 11:09:57]   ✅ 6 rules compared — 2 discrepancies found
+[2026-06-23 11:09:58] 
+Comparing page: /dashboard/settings (13 rules)
+[2026-06-23 11:10:00]   ✅ 13 rules compared — 0 discrepancies found
+[2026-06-23 11:10:01] 
+Comparing page: /privacy (1 rules)
+[2026-06-23 11:10:24]   ✅ 1 rules compared — 0 discrepancies found
+[2026-06-23 11:10:25] 
+Comparing page: /terms (2 rules)
+[2026-06-23 11:10:35]   ✅ 2 rules compared — 0 discrepancies found
+[2026-06-23 11:10:36] 
+✅ Comparison complete!
+[2026-06-23 11:10:36]    Total rules checked : 117
+[2026-06-23 11:10:36]    Discrepancies found : 14
+[2026-06-23 11:10:36]    Passed              : 103
+[2026-06-23 11:10:36]    Pages done          : 13 / 13
+[2026-06-23 11:10:36]    Saved to            : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\discrepancy_report.json
+[2026-06-23 14:05:21] Reading Groq API key...
+[2026-06-23 14:05:22] API key loaded ✅
+[2026-06-23 14:05:22] Loading guidelines: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\guidelines_parsed.json
+[2026-06-23 14:05:22] Loaded 117 guideline rules ✅
+[2026-06-23 14:05:22] Loading live UI data: D:\STUDIES\Internship\Vikas Anna\Assignment\2_extraction\json_data\live_ui_extracted.json
+[2026-06-23 14:05:22] Loaded 14 live pages ✅
+[2026-06-23 14:05:22] Found existing report with 117 results across 13 pages — will RESUME, skipping those ✅
+[2026-06-23 14:05:22] Guideline rules span 13 unique URLs
+[2026-06-23 14:05:22] Live UI data spans 14 unique URLs
+[2026-06-23 14:05:22] 
+Skipping page: / (already in existing report) ⏭️
+[2026-06-23 14:05:22] 
+Skipping page: /login (already in existing report) ⏭️
+[2026-06-23 14:05:22] 
+Skipping page: /dashboard/my-applications (already in existing report) ⏭️
+[2026-06-23 14:05:22] 
+Skipping page: /dashboard/facilities (already in existing report) ⏭️
+[2026-06-23 14:05:22] 
+Skipping page: /dashboard/action-items (already in existing report) ⏭️
+[2026-06-23 14:05:22] 
+Skipping page: /dashboard/announcements (already in existing report) ⏭️
+[2026-06-23 14:05:22] 
+Skipping page: /dashboard/faqs (already in existing report) ⏭️
+[2026-06-23 14:05:22] 
+Skipping page: /dashboard/tickets (already in existing report) ⏭️
+[2026-06-23 14:05:22] 
+Skipping page: /dashboard/tickets#new-ticket-panel (already in existing report) ⏭️
+[2026-06-23 14:05:22] 
+Skipping page: /dashboard/contact (already in existing report) ⏭️
+[2026-06-23 14:05:22] 
+Skipping page: /dashboard/settings (already in existing report) ⏭️
+[2026-06-23 14:05:22] 
+Skipping page: /privacy (already in existing report) ⏭️
+[2026-06-23 14:05:22] 
+Skipping page: /terms (already in existing report) ⏭️
+[2026-06-23 14:05:22] 
+✅ Comparison complete!
+[2026-06-23 14:05:22]    Total rules checked : 117
+[2026-06-23 14:05:22]    Discrepancies found : 7
+[2026-06-23 14:05:22]    Passed              : 110
+[2026-06-23 14:05:22]    Pages done          : 13 / 13
+[2026-06-23 14:05:22]    Saved to            : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\discrepancy_report.json
+[2026-06-23 14:06:44] Reading Groq API key...
+[2026-06-23 14:06:45] API key loaded ✅
+[2026-06-23 14:06:45] Loading guidelines: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\guidelines_parsed.json
+[2026-06-23 14:06:45] Loaded 117 guideline rules ✅
+[2026-06-23 14:06:45] Loading live UI data: D:\STUDIES\Internship\Vikas Anna\Assignment\2_extraction\json_data\live_ui_extracted.json
+[2026-06-23 14:06:45] Loaded 14 live pages ✅
+[2026-06-23 14:06:45] Guideline rules span 13 unique URLs
+[2026-06-23 14:06:45] Live UI data spans 14 unique URLs
+[2026-06-23 14:06:45] 
+Comparing page: / (8 rules)
+[2026-06-23 14:06:47]   ✅ 8 rules compared — 1 discrepancies found
+[2026-06-23 14:06:48] 
+Comparing page: /login (3 rules)
+[2026-06-23 14:07:07]   ✅ 3 rules compared — 1 discrepancies found
+[2026-06-23 14:07:08] 
+Comparing page: /dashboard/my-applications (40 rules)
+[2026-06-23 14:07:16]   ✅ 40 rules compared — 2 discrepancies found
+[2026-06-23 14:07:17] 
+Comparing page: /dashboard/facilities (14 rules)
+[2026-06-23 14:08:04]   ✅ 14 rules compared — 0 discrepancies found
+[2026-06-23 14:08:05] 
+Comparing page: /dashboard/action-items (10 rules)
+[2026-06-23 14:08:21]   ✅ 10 rules compared — 0 discrepancies found
+[2026-06-23 14:08:23] 
+Comparing page: /dashboard/announcements (8 rules)
+[2026-06-23 14:08:55]   ✅ 8 rules compared — 2 discrepancies found
+[2026-06-23 14:08:56] 
+Comparing page: /dashboard/faqs (2 rules)
+[2026-06-23 14:09:14]   ✅ 2 rules compared — 1 discrepancies found
+[2026-06-23 14:09:15] 
+Comparing page: /dashboard/tickets (7 rules)
+[2026-06-23 14:09:17]   ✅ 7 rules compared — 4 discrepancies found
+[2026-06-23 14:09:18] 
+Comparing page: /dashboard/tickets#new-ticket-panel (3 rules)
+[2026-06-23 14:09:41]   ✅ 3 rules compared — 0 discrepancies found
+[2026-06-23 14:09:42] 
+Comparing page: /dashboard/contact (6 rules)
+[2026-06-23 14:09:42]   ❌ DAILY TOKEN QUOTA EXHAUSTED. Stopping for now — progress is saved. Run again later to resume. (Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kvfg0ak9f7sb8t1kr4dkna1b` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 93079, Requested 7749. Please try again in 11m55.392s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}})
+[2026-06-23 14:09:42] 
+⏸️  Comparison paused (quota limit) — resume by running again later.
+[2026-06-23 14:09:42]    Total rules checked : 95
+[2026-06-23 14:09:42]    Discrepancies found : 11
+[2026-06-23 14:09:42]    Passed              : 84
+[2026-06-23 14:09:42]    Pages done          : 9 / 13
+[2026-06-23 14:09:42]    Pages remaining     : ['/dashboard/contact', '/dashboard/settings', '/privacy', '/terms']
+[2026-06-23 14:09:42]    Saved to            : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\discrepancy_report.json
+[2026-06-23 14:31:36] Reading Groq API key...
+[2026-06-23 14:31:36] API key loaded ✅
+[2026-06-23 14:31:36] Loading guidelines: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\guidelines_parsed.json
+[2026-06-23 14:31:36] Loaded 117 guideline rules ✅
+[2026-06-23 14:31:36] Loading live UI data: D:\STUDIES\Internship\Vikas Anna\Assignment\2_extraction\json_data\live_ui_extracted.json
+[2026-06-23 14:31:36] Loaded 14 live pages ✅
+[2026-06-23 14:31:36] Found existing report with 95 results across 9 pages — will RESUME, skipping those ✅
+[2026-06-23 14:31:36] Guideline rules span 13 unique URLs
+[2026-06-23 14:31:36] Live UI data spans 14 unique URLs
+[2026-06-23 14:31:36] 
+Skipping page: / (already in existing report) ⏭️
+[2026-06-23 14:31:36] 
+Skipping page: /login (already in existing report) ⏭️
+[2026-06-23 14:31:36] 
+Skipping page: /dashboard/my-applications (already in existing report) ⏭️
+[2026-06-23 14:31:36] 
+Skipping page: /dashboard/facilities (already in existing report) ⏭️
+[2026-06-23 14:31:36] 
+Skipping page: /dashboard/action-items (already in existing report) ⏭️
+[2026-06-23 14:31:36] 
+Skipping page: /dashboard/announcements (already in existing report) ⏭️
+[2026-06-23 14:31:36] 
+Skipping page: /dashboard/faqs (already in existing report) ⏭️
+[2026-06-23 14:31:36] 
+Skipping page: /dashboard/tickets (already in existing report) ⏭️
+[2026-06-23 14:31:36] 
+Skipping page: /dashboard/tickets#new-ticket-panel (already in existing report) ⏭️
+[2026-06-23 14:31:36] 
+Comparing page: /dashboard/contact (6 rules)
+[2026-06-23 14:31:38]   ✅ 6 rules compared — 2 discrepancies found
+[2026-06-23 14:31:39] 
+Comparing page: /dashboard/settings (13 rules)
+[2026-06-23 14:32:02]   ✅ 13 rules compared — 0 discrepancies found
+[2026-06-23 14:32:03] 
+Comparing page: /privacy (1 rules)
+[2026-06-23 14:32:16]   ⚠️ Server busy (Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kvjj0fr9fpwa4b5tsfpwhzrd` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 9142, Requested 7617. Please try again in 23.795s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}), retrying in 10s...
+[2026-06-23 14:32:41]   ✅ 1 rules compared — 0 discrepancies found
+[2026-06-23 14:32:54] Reading Groq API key...
+[2026-06-23 14:32:54] API key loaded ✅
+[2026-06-23 14:32:54] Loading guidelines: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\guidelines_parsed.json
+[2026-06-23 14:32:54] Loaded 117 guideline rules ✅
+[2026-06-23 14:32:54] Loading live UI data: D:\STUDIES\Internship\Vikas Anna\Assignment\2_extraction\json_data\live_ui_extracted.json
+[2026-06-23 14:32:54] Loaded 14 live pages ✅
+[2026-06-23 14:32:54] Found existing report with 115 results across 12 pages — will RESUME, skipping those ✅
+[2026-06-23 14:32:54] Guideline rules span 13 unique URLs
+[2026-06-23 14:32:54] Live UI data spans 14 unique URLs
+[2026-06-23 14:32:54] 
+Skipping page: / (already in existing report) ⏭️
+[2026-06-23 14:32:54] 
+Skipping page: /login (already in existing report) ⏭️
+[2026-06-23 14:32:54] 
+Skipping page: /dashboard/my-applications (already in existing report) ⏭️
+[2026-06-23 14:32:54] 
+Skipping page: /dashboard/facilities (already in existing report) ⏭️
+[2026-06-23 14:32:54] 
+Skipping page: /dashboard/action-items (already in existing report) ⏭️
+[2026-06-23 14:32:54] 
+Skipping page: /dashboard/announcements (already in existing report) ⏭️
+[2026-06-23 14:32:54] 
+Skipping page: /dashboard/faqs (already in existing report) ⏭️
+[2026-06-23 14:32:54] 
+Skipping page: /dashboard/tickets (already in existing report) ⏭️
+[2026-06-23 14:32:54] 
+Skipping page: /dashboard/tickets#new-ticket-panel (already in existing report) ⏭️
+[2026-06-23 14:32:54] 
+Skipping page: /dashboard/contact (already in existing report) ⏭️
+[2026-06-23 14:32:54] 
+Skipping page: /dashboard/settings (already in existing report) ⏭️
+[2026-06-23 14:32:54] 
+Skipping page: /privacy (already in existing report) ⏭️
+[2026-06-23 14:32:54] 
+Comparing page: /terms (2 rules)
+[2026-06-23 14:32:54]   ❌ Error comparing page: Error code: 400 - {'error': {'message': 'Organization has been restricted. Please reach out to support if you believe this was in error.', 'type': 'invalid_request_error', 'code': 'organization_restricted'}}
+[2026-06-23 14:32:54]   ⚠️ No comparisons obtained for /terms, skipping
+[2026-06-23 14:32:55] 
+⏸️  Comparison paused (quota limit) — resume by running again later.
+[2026-06-23 14:32:55]    Total rules checked : 115
+[2026-06-23 14:32:55]    Discrepancies found : 13
+[2026-06-23 14:32:55]    Passed              : 102
+[2026-06-23 14:32:55]    Pages done          : 12 / 13
+[2026-06-23 14:32:55]    Pages remaining     : ['/terms']
+[2026-06-23 14:32:55]    Saved to            : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\discrepancy_report.json
+[2026-06-23 14:33:33] Reading Groq API key...
+[2026-06-23 14:33:33] API key loaded ✅
+[2026-06-23 14:33:33] Loading guidelines: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\guidelines_parsed.json
+[2026-06-23 14:33:33] Loaded 117 guideline rules ✅
+[2026-06-23 14:33:33] Loading live UI data: D:\STUDIES\Internship\Vikas Anna\Assignment\2_extraction\json_data\live_ui_extracted.json
+[2026-06-23 14:33:33] Loaded 14 live pages ✅
+[2026-06-23 14:33:33] Guideline rules span 13 unique URLs
+[2026-06-23 14:33:33] Live UI data spans 14 unique URLs
+[2026-06-23 14:33:33] 
+Comparing page: / (8 rules)
+[2026-06-23 14:33:33]   ❌ Error comparing page: Error code: 400 - {'error': {'message': 'Organization has been restricted. Please reach out to support if you believe this was in error.', 'type': 'invalid_request_error', 'code': 'organization_restricted'}}
+[2026-06-23 14:33:33]   ⚠️ No comparisons obtained for /, skipping
+[2026-06-23 14:33:34] 
+Comparing page: /login (3 rules)
+[2026-06-23 14:33:35]   ❌ Error comparing page: Error code: 400 - {'error': {'message': 'Organization has been restricted. Please reach out to support if you believe this was in error.', 'type': 'invalid_request_error', 'code': 'organization_restricted'}}
+[2026-06-23 14:33:35]   ⚠️ No comparisons obtained for /login, skipping
+[2026-06-23 14:33:36] 
+Comparing page: /dashboard/my-applications (40 rules)
+[2026-06-23 14:33:36]   ❌ Error comparing page: Error code: 400 - {'error': {'message': 'Organization has been restricted. Please reach out to support if you believe this was in error.', 'type': 'invalid_request_error', 'code': 'organization_restricted'}}
+[2026-06-23 14:33:36]   ⚠️ No comparisons obtained for /dashboard/my-applications, skipping
+[2026-06-23 14:33:37] 
+Comparing page: /dashboard/facilities (14 rules)
+[2026-06-23 14:33:37]   ❌ Error comparing page: Error code: 400 - {'error': {'message': 'Organization has been restricted. Please reach out to support if you believe this was in error.', 'type': 'invalid_request_error', 'code': 'organization_restricted'}}
+[2026-06-23 14:33:37]   ⚠️ No comparisons obtained for /dashboard/facilities, skipping
+[2026-06-23 14:33:38] 
+Comparing page: /dashboard/action-items (10 rules)
+[2026-06-23 14:33:38]   ❌ Error comparing page: Error code: 400 - {'error': {'message': 'Organization has been restricted. Please reach out to support if you believe this was in error.', 'type': 'invalid_request_error', 'code': 'organization_restricted'}}
+[2026-06-23 14:33:38]   ⚠️ No comparisons obtained for /dashboard/action-items, skipping
+[2026-06-23 14:33:39] 
+Comparing page: /dashboard/announcements (8 rules)
+[2026-06-23 14:33:39]   ❌ Error comparing page: Error code: 400 - {'error': {'message': 'Organization has been restricted. Please reach out to support if you believe this was in error.', 'type': 'invalid_request_error', 'code': 'organization_restricted'}}
+[2026-06-23 14:33:39]   ⚠️ No comparisons obtained for /dashboard/announcements, skipping
+[2026-06-23 14:33:59] Reading Groq API key...
+[2026-06-23 14:34:00] API key loaded ✅
+[2026-06-23 14:34:00] Loading guidelines: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\guidelines_parsed.json
+[2026-06-23 14:34:00] Loaded 117 guideline rules ✅
+[2026-06-23 14:34:00] Loading live UI data: D:\STUDIES\Internship\Vikas Anna\Assignment\2_extraction\json_data\live_ui_extracted.json
+[2026-06-23 14:34:00] Loaded 14 live pages ✅
+[2026-06-23 14:34:00] Guideline rules span 13 unique URLs
+[2026-06-23 14:34:00] Live UI data spans 14 unique URLs
+[2026-06-23 14:34:00] 
+Comparing page: / (8 rules)
+[2026-06-23 14:34:02]   ✅ 8 rules compared — 1 discrepancies found
+[2026-06-23 14:34:03] 
+Comparing page: /login (3 rules)
+[2026-06-23 14:34:22]   ✅ 3 rules compared — 1 discrepancies found
+[2026-06-23 14:34:23] 
+Comparing page: /dashboard/my-applications (40 rules)
+[2026-06-23 14:34:50]   ✅ 40 rules compared — 1 discrepancies found
+[2026-06-23 14:34:51] 
+Comparing page: /dashboard/facilities (14 rules)
+[2026-06-23 14:35:38]   ✅ 14 rules compared — 1 discrepancies found
+[2026-06-23 14:35:39] 
+Comparing page: /dashboard/action-items (10 rules)
+[2026-06-23 14:35:45]   ✅ 10 rules compared — 0 discrepancies found
+[2026-06-23 14:35:46] 
+Comparing page: /dashboard/announcements (8 rules)
+[2026-06-23 14:36:09]   ✅ 8 rules compared — 2 discrepancies found
+[2026-06-23 14:36:10] 
+Comparing page: /dashboard/faqs (2 rules)
+[2026-06-23 14:36:21]   ✅ 2 rules compared — 1 discrepancies found
+[2026-06-23 14:36:22] 
+Comparing page: /dashboard/tickets (7 rules)
+[2026-06-23 14:36:32]   ✅ 7 rules compared — 4 discrepancies found
+[2026-06-23 14:36:33] 
+Comparing page: /dashboard/tickets#new-ticket-panel (3 rules)
+[2026-06-23 14:36:46]   ✅ 3 rules compared — 0 discrepancies found
+[2026-06-23 14:36:47] 
+Comparing page: /dashboard/contact (6 rules)
+[2026-06-23 14:36:49]   ✅ 6 rules compared — 2 discrepancies found
+[2026-06-23 14:36:50] 
+Comparing page: /dashboard/settings (13 rules)
+[2026-06-23 14:36:53]   ✅ 13 rules compared — 0 discrepancies found
+[2026-06-23 14:36:54] 
+Comparing page: /privacy (1 rules)
+[2026-06-23 14:37:14]   ✅ 1 rules compared — 0 discrepancies found
+[2026-06-23 14:37:15] 
+Comparing page: /terms (2 rules)
+[2026-06-23 14:37:17]   ✅ 2 rules compared — 0 discrepancies found
+[2026-06-23 14:37:18] 
+✅ Comparison complete!
+[2026-06-23 14:37:18]    Total rules checked : 117
+[2026-06-23 14:37:18]    Discrepancies found : 13
+[2026-06-23 14:37:18]    Passed              : 104
+[2026-06-23 14:37:18]    Pages done          : 13 / 13
+[2026-06-23 14:37:18]    Saved to            : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\discrepancy_report.json
+[2026-06-23 15:09:38] Reading Groq API key...
+[2026-06-23 15:09:39] API key loaded ✅
+[2026-06-23 15:09:39] Loading guidelines: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\guidelines_parsed.json
+[2026-06-23 15:09:39] Loaded 116 guideline rules ✅
+[2026-06-23 15:09:39] Loading live UI data: D:\STUDIES\Internship\Vikas Anna\Assignment\2_extraction\json_data\live_ui_extracted.json
+[2026-06-23 15:09:39] Loaded 14 live pages ✅
+[2026-06-23 15:09:39] Guideline rules span 13 unique URLs
+[2026-06-23 15:09:39] Live UI data spans 14 unique URLs
+[2026-06-23 15:09:39] 
+Comparing page: / (8 rules)
+[2026-06-23 15:09:41]   ✅ 8 rules compared — 1 discrepancies found
+[2026-06-23 15:09:42] 
+Comparing page: /login (3 rules)
+[2026-06-23 15:10:01]   ✅ 3 rules compared — 1 discrepancies found
+[2026-06-23 15:10:02] 
+Comparing page: /dashboard/my-applications (40 rules)
+[2026-06-23 15:10:58]   ✅ 40 rules compared — 3 discrepancies found
+[2026-06-23 15:10:59] 
+Comparing page: /dashboard/facilities (14 rules)
+[2026-06-23 15:11:29]   ✅ 14 rules compared — 1 discrepancies found
+[2026-06-23 15:11:30] 
+Comparing page: /dashboard/action-items (10 rules)
+[2026-06-23 15:12:12]   ✅ 10 rules compared — 0 discrepancies found
+[2026-06-23 15:12:13] 
+Comparing page: /dashboard/announcements (8 rules)
+[2026-06-23 15:12:16]   ✅ 8 rules compared — 2 discrepancies found
+[2026-06-23 15:12:17] 
+Comparing page: /dashboard/faqs (2 rules)
+[2026-06-23 15:12:18]   ✅ 2 rules compared — 1 discrepancies found
+[2026-06-23 15:12:19] 
+Comparing page: /dashboard/tickets (2 rules)
+[2026-06-23 15:12:38]   ✅ 2 rules compared — 0 discrepancies found
+[2026-06-23 15:12:39] 
+Comparing page: /dashboard/tickets#new-ticket-panel (7 rules)
+[2026-06-23 15:12:40]   ✅ 7 rules compared — 1 discrepancies found
+[2026-06-23 15:12:41] 
+Comparing page: /dashboard/contact (6 rules)
+[2026-06-23 15:12:50]   ✅ 6 rules compared — 1 discrepancies found
+[2026-06-23 15:12:51] 
+Comparing page: /dashboard/settings (13 rules)
+[2026-06-23 15:12:51]   ❌ DAILY TOKEN QUOTA EXHAUSTED. Stopping for now — progress is saved. Run again later to resume. (Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kvjqddc0f9xvg5ebm8v8mrt2` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 98801, Requested 2884. Please try again in 24m15.84s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}})
+[2026-06-23 15:12:51] 
+⏸️  Comparison paused (quota limit) — resume by running again later.
+[2026-06-23 15:12:51]    Total rules checked : 100
+[2026-06-23 15:12:51]    Discrepancies found : 11
+[2026-06-23 15:12:51]    Passed              : 89
+[2026-06-23 15:12:51]    Pages done          : 10 / 13
+[2026-06-23 15:12:51]    Pages remaining     : ['/dashboard/settings', '/privacy', '/terms']
+[2026-06-23 15:12:51]    Saved to            : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\discrepancy_report.json
+[2026-06-23 15:48:41] Reading Groq API key...
+[2026-06-23 15:48:42] API key loaded ✅
+[2026-06-23 15:48:42] Loading guidelines: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\guidelines_parsed.json
+[2026-06-23 15:48:42] Loaded 116 guideline rules ✅
+[2026-06-23 15:48:42] Loading live UI data: D:\STUDIES\Internship\Vikas Anna\Assignment\2_extraction\json_data\live_ui_extracted.json
+[2026-06-23 15:48:42] Loaded 14 live pages ✅
+[2026-06-23 15:48:42] Guideline rules span 13 unique URLs
+[2026-06-23 15:48:42] Live UI data spans 14 unique URLs
+[2026-06-23 15:48:42] 
+Comparing page: / (8 rules)
+[2026-06-23 15:48:44]   ✅ 8 rules compared — 1 discrepancies found
+[2026-06-23 15:48:45] 
+Comparing page: /login (3 rules)
+[2026-06-23 15:49:04]   ✅ 3 rules compared — 1 discrepancies found
+[2026-06-23 15:49:05] 
+Comparing page: /dashboard/my-applications (40 rules)
+[2026-06-23 15:50:02]   ✅ 40 rules compared — 2 discrepancies found
+[2026-06-23 15:50:03] 
+Comparing page: /dashboard/facilities (14 rules)
+[2026-06-23 15:50:33]   ✅ 14 rules compared — 1 discrepancies found
+[2026-06-23 15:50:34] 
+Comparing page: /dashboard/action-items (10 rules)
+[2026-06-23 15:50:50]   ✅ 10 rules compared — 0 discrepancies found
+[2026-06-23 15:50:51] 
+Comparing page: /dashboard/announcements (8 rules)
+[2026-06-23 15:51:23]   ✅ 8 rules compared — 2 discrepancies found
+[2026-06-23 15:51:24] 
+Comparing page: /dashboard/faqs (2 rules)
+[2026-06-23 15:51:34]   ✅ 2 rules compared — 1 discrepancies found
+[2026-06-23 15:51:35] 
+Comparing page: /dashboard/tickets (2 rules)
+[2026-06-23 15:51:45]   ✅ 2 rules compared — 0 discrepancies found
+[2026-06-23 15:51:46] 
+Comparing page: /dashboard/tickets#new-ticket-panel (7 rules)
+[2026-06-23 15:51:58]   ✅ 7 rules compared — 1 discrepancies found
+[2026-06-23 15:51:59] 
+Comparing page: /dashboard/contact (6 rules)
+[2026-06-23 15:52:01]   ✅ 6 rules compared — 1 discrepancies found
+[2026-06-23 15:52:02] 
+Comparing page: /dashboard/settings (13 rules)
+[2026-06-23 15:52:10]   ✅ 13 rules compared — 0 discrepancies found
+[2026-06-23 15:52:11] 
+Comparing page: /privacy (1 rules)
+[2026-06-23 15:52:38]   ✅ 1 rules compared — 0 discrepancies found
+[2026-06-23 15:52:39] 
+Comparing page: /terms (2 rules)
+[2026-06-23 15:52:49]   ✅ 2 rules compared — 0 discrepancies found
+[2026-06-23 15:52:50] 
+✅ Comparison complete!
+[2026-06-23 15:52:50]    Total rules checked : 116
+[2026-06-23 15:52:50]    Discrepancies found : 10
+[2026-06-23 15:52:50]    Passed              : 106
+[2026-06-23 15:52:50]    Pages done          : 13 / 13
+[2026-06-23 15:52:50]    Saved to            : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\discrepancy_report.json
+[2026-06-23 18:14:42] Reading Groq API key...
+[2026-06-23 18:14:42] API key loaded ✅
+[2026-06-23 18:14:42] Loading guidelines: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\guidelines_parsed.json
+[2026-06-23 18:14:42] Loaded 116 guideline rules ✅
+[2026-06-23 18:14:42] Loading live UI data: D:\STUDIES\Internship\Vikas Anna\Assignment\2_extraction\json_data\live_ui_extracted.json
+[2026-06-23 18:14:42] Loaded 14 live pages ✅
+[2026-06-23 18:14:42] Guideline rules span 13 unique URLs
+[2026-06-23 18:14:42] Live UI data spans 14 unique URLs
+[2026-06-23 18:14:42] 
+Comparing page: / (8 rules)
+[2026-06-23 18:14:44]   ✅ 8 rules compared — 1 discrepancies found
+[2026-06-23 18:14:45] 
+Comparing page: /login (3 rules)
+[2026-06-23 18:15:05]   ✅ 3 rules compared — 1 discrepancies found
+[2026-06-23 18:15:06] 
+Comparing page: /dashboard/my-applications (40 rules)
+[2026-06-23 18:16:03]   ✅ 40 rules compared — 1 discrepancies found
+[2026-06-23 18:16:04] 
+Comparing page: /dashboard/facilities (14 rules)
+[2026-06-23 18:16:06]   ✅ 14 rules compared — 0 discrepancies found
+[2026-06-23 18:16:07] 
+Comparing page: /dashboard/action-items (10 rules)
+[2026-06-23 18:16:50]   ✅ 10 rules compared — 0 discrepancies found
+[2026-06-23 18:16:51] 
+Comparing page: /dashboard/announcements (8 rules)
+[2026-06-23 18:17:09]   ✅ 8 rules compared — 2 discrepancies found
+[2026-06-23 18:17:10] 
+Comparing page: /dashboard/faqs (2 rules)
+[2026-06-23 18:17:45]   ✅ 2 rules compared — 1 discrepancies found
+[2026-06-23 18:17:46] 
+Comparing page: /dashboard/tickets (2 rules)
+[2026-06-23 18:17:48]   ✅ 2 rules compared — 0 discrepancies found
+[2026-06-23 18:17:49] 
+Comparing page: /dashboard/tickets#new-ticket-panel (7 rules)
+[2026-06-23 18:17:51]   ✅ 7 rules compared — 1 discrepancies found
+[2026-06-23 18:17:52] 
+Comparing page: /dashboard/contact (6 rules)
+[2026-06-23 18:18:02]   ✅ 6 rules compared — 1 discrepancies found
+[2026-06-23 18:18:03] 
+Comparing page: /dashboard/settings (13 rules)
+[2026-06-23 18:18:03]   ❌ DAILY TOKEN QUOTA EXHAUSTED. Stopping for now — progress is saved. Run again later to resume. (Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kvszhfm4e8yvwb0haxeptxkg` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 97669, Requested 6194. Please try again in 55m37.631999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}})
+[2026-06-23 18:18:03] 
+⏸️  Comparison paused (quota limit) — resume by running again later.
+[2026-06-23 18:18:03]    Total rules checked : 100
+[2026-06-23 18:18:03]    Discrepancies found : 8
+[2026-06-23 18:18:03]    Passed              : 92
+[2026-06-23 18:18:03]    Pages done          : 10 / 13
+[2026-06-23 18:18:03]    Pages remaining     : ['/dashboard/settings', '/privacy', '/terms']
+[2026-06-23 18:18:03]    Saved to            : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\discrepancy_report.json
+[2026-06-23 18:18:12] Reading Groq API key...
+[2026-06-23 18:18:13] API key loaded ✅
+[2026-06-23 18:18:13] Loading guidelines: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\guidelines_parsed.json
+[2026-06-23 18:18:13] Loaded 116 guideline rules ✅
+[2026-06-23 18:18:13] Loading live UI data: D:\STUDIES\Internship\Vikas Anna\Assignment\2_extraction\json_data\live_ui_extracted.json
+[2026-06-23 18:18:13] Loaded 14 live pages ✅
+[2026-06-23 18:18:13] Found existing report with 100 results across 10 pages — will RESUME, skipping those ✅
+[2026-06-23 18:18:13] Guideline rules span 13 unique URLs
+[2026-06-23 18:18:13] Live UI data spans 14 unique URLs
+[2026-06-23 18:18:13] 
+Skipping page: / (already in existing report) ⏭️
+[2026-06-23 18:18:13] 
+Skipping page: /login (already in existing report) ⏭️
+[2026-06-23 18:18:13] 
+Skipping page: /dashboard/my-applications (already in existing report) ⏭️
+[2026-06-23 18:18:13] 
+Skipping page: /dashboard/facilities (already in existing report) ⏭️
+[2026-06-23 18:18:13] 
+Skipping page: /dashboard/action-items (already in existing report) ⏭️
+[2026-06-23 18:18:13] 
+Skipping page: /dashboard/announcements (already in existing report) ⏭️
+[2026-06-23 18:18:13] 
+Skipping page: /dashboard/faqs (already in existing report) ⏭️
+[2026-06-23 18:18:13] 
+Skipping page: /dashboard/tickets (already in existing report) ⏭️
+[2026-06-23 18:18:13] 
+Skipping page: /dashboard/tickets#new-ticket-panel (already in existing report) ⏭️
+[2026-06-23 18:18:13] 
+Skipping page: /dashboard/contact (already in existing report) ⏭️
+[2026-06-23 18:18:13] 
+Comparing page: /dashboard/settings (13 rules)
+[2026-06-23 18:18:13]   ❌ Error comparing page: Error code: 400 - {'error': {'message': 'Organization has been restricted. Please reach out to support if you believe this was in error.', 'type': 'invalid_request_error', 'code': 'organization_restricted'}}
+[2026-06-23 18:18:13]   ⚠️ No comparisons obtained for /dashboard/settings, skipping
+[2026-06-23 18:18:14] 
+Comparing page: /privacy (1 rules)
+[2026-06-23 18:18:14]   ❌ Error comparing page: Error code: 400 - {'error': {'message': 'Organization has been restricted. Please reach out to support if you believe this was in error.', 'type': 'invalid_request_error', 'code': 'organization_restricted'}}
+[2026-06-23 18:18:14]   ⚠️ No comparisons obtained for /privacy, skipping
+[2026-06-23 18:18:15] 
+Comparing page: /terms (2 rules)
+[2026-06-23 18:18:15]   ❌ Error comparing page: Error code: 400 - {'error': {'message': 'Organization has been restricted. Please reach out to support if you believe this was in error.', 'type': 'invalid_request_error', 'code': 'organization_restricted'}}
+[2026-06-23 18:18:15]   ⚠️ No comparisons obtained for /terms, skipping
+[2026-06-23 18:18:16] 
+⏸️  Comparison paused (quota limit) — resume by running again later.
+[2026-06-23 18:18:16]    Total rules checked : 100
+[2026-06-23 18:18:16]    Discrepancies found : 8
+[2026-06-23 18:18:16]    Passed              : 92
+[2026-06-23 18:18:16]    Pages done          : 10 / 13
+[2026-06-23 18:18:16]    Pages remaining     : ['/dashboard/settings', '/privacy', '/terms']
+[2026-06-23 18:18:16]    Saved to            : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\discrepancy_report.json
+[2026-06-23 18:18:23] Reading Groq API key...
+[2026-06-23 18:18:23] API key loaded ✅
+[2026-06-23 18:18:23] Loading guidelines: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\guidelines_parsed.json
+[2026-06-23 18:18:23] Loaded 116 guideline rules ✅
+[2026-06-23 18:18:23] Loading live UI data: D:\STUDIES\Internship\Vikas Anna\Assignment\2_extraction\json_data\live_ui_extracted.json
+[2026-06-23 18:18:23] Loaded 14 live pages ✅
+[2026-06-23 18:18:24] Found existing report with 100 results across 10 pages — will RESUME, skipping those ✅
+[2026-06-23 18:18:24] Guideline rules span 13 unique URLs
+[2026-06-23 18:18:24] Live UI data spans 14 unique URLs
+[2026-06-23 18:18:24] 
+Skipping page: / (already in existing report) ⏭️
+[2026-06-23 18:18:24] 
+Skipping page: /login (already in existing report) ⏭️
+[2026-06-23 18:18:24] 
+Skipping page: /dashboard/my-applications (already in existing report) ⏭️
+[2026-06-23 18:18:24] 
+Skipping page: /dashboard/facilities (already in existing report) ⏭️
+[2026-06-23 18:18:24] 
+Skipping page: /dashboard/action-items (already in existing report) ⏭️
+[2026-06-23 18:18:24] 
+Skipping page: /dashboard/announcements (already in existing report) ⏭️
+[2026-06-23 18:18:24] 
+Skipping page: /dashboard/faqs (already in existing report) ⏭️
+[2026-06-23 18:18:24] 
+Skipping page: /dashboard/tickets (already in existing report) ⏭️
+[2026-06-23 18:18:24] 
+Skipping page: /dashboard/tickets#new-ticket-panel (already in existing report) ⏭️
+[2026-06-23 18:18:24] 
+Skipping page: /dashboard/contact (already in existing report) ⏭️
+[2026-06-23 18:18:24] 
+Comparing page: /dashboard/settings (13 rules)
+[2026-06-23 18:18:27]   ✅ 13 rules compared — 0 discrepancies found
+[2026-06-23 18:18:28] 
+Comparing page: /privacy (1 rules)
+[2026-06-23 18:18:50]   ✅ 1 rules compared — 0 discrepancies found
+[2026-06-23 18:18:51] 
+Comparing page: /terms (2 rules)
+[2026-06-23 18:19:02]   ✅ 2 rules compared — 0 discrepancies found
+[2026-06-23 18:19:03] 
+✅ Comparison complete!
+[2026-06-23 18:19:03]    Total rules checked : 116
+[2026-06-23 18:19:03]    Discrepancies found : 8
+[2026-06-23 18:19:03]    Passed              : 108
+[2026-06-23 18:19:03]    Pages done          : 13 / 13
+[2026-06-23 18:19:03]    Saved to            : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\discrepancy_report.json
+[2026-06-23 18:28:31] Reading Groq API key...
+[2026-06-23 18:28:31] API key loaded ✅
+[2026-06-23 18:28:31] Loading guidelines: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\guidelines_parsed.json
+[2026-06-23 18:28:31] Loaded 116 guideline rules ✅
+[2026-06-23 18:28:31] Loading live UI data: D:\STUDIES\Internship\Vikas Anna\Assignment\2_extraction\json_data\live_ui_extracted.json
+[2026-06-23 18:28:31] Loaded 14 live pages ✅
+[2026-06-23 18:28:31] Found existing report with 116 results across 13 pages — will RESUME, skipping those ✅
+[2026-06-23 18:28:31] Guideline rules span 13 unique URLs
+[2026-06-23 18:28:31] Live UI data spans 14 unique URLs
+[2026-06-23 18:28:31] 
+Skipping page: / (already in existing report) ⏭️
+[2026-06-23 18:28:31] 
+Skipping page: /login (already in existing report) ⏭️
+[2026-06-23 18:28:31] 
+Skipping page: /dashboard/my-applications (already in existing report) ⏭️
+[2026-06-23 18:28:31] 
+Skipping page: /dashboard/facilities (already in existing report) ⏭️
+[2026-06-23 18:28:31] 
+Skipping page: /dashboard/action-items (already in existing report) ⏭️
+[2026-06-23 18:28:31] 
+Skipping page: /dashboard/announcements (already in existing report) ⏭️
+[2026-06-23 18:28:31] 
+Skipping page: /dashboard/faqs (already in existing report) ⏭️
+[2026-06-23 18:28:31] 
+Skipping page: /dashboard/tickets (already in existing report) ⏭️
+[2026-06-23 18:28:31] 
+Skipping page: /dashboard/tickets#new-ticket-panel (already in existing report) ⏭️
+[2026-06-23 18:28:31] 
+Skipping page: /dashboard/contact (already in existing report) ⏭️
+[2026-06-23 18:28:31] 
+Skipping page: /dashboard/settings (already in existing report) ⏭️
+[2026-06-23 18:28:31] 
+Skipping page: /privacy (already in existing report) ⏭️
+[2026-06-23 18:28:31] 
+Skipping page: /terms (already in existing report) ⏭️
+[2026-06-23 18:28:31] 
+✅ Comparison complete!
+[2026-06-23 18:28:31]    Total rules checked : 116
+[2026-06-23 18:28:31]    Discrepancies found : 2
+[2026-06-23 18:28:31]    Passed              : 114
+[2026-06-23 18:28:31]    Pages done          : 13 / 13
+[2026-06-23 18:28:31]    Saved to            : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\discrepancy_report.json
+[2026-06-23 18:28:42] Reading Groq API key...
+[2026-06-23 18:28:42] API key loaded ✅
+[2026-06-23 18:28:42] Loading guidelines: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\guidelines_parsed.json
+[2026-06-23 18:28:42] Loaded 116 guideline rules ✅
+[2026-06-23 18:28:42] Loading live UI data: D:\STUDIES\Internship\Vikas Anna\Assignment\2_extraction\json_data\live_ui_extracted.json
+[2026-06-23 18:28:42] Loaded 14 live pages ✅
+[2026-06-23 18:28:42] Guideline rules span 13 unique URLs
+[2026-06-23 18:28:42] Live UI data spans 14 unique URLs
+[2026-06-23 18:28:42] 
+Comparing page: / (8 rules)
+[2026-06-23 18:28:46]   ✅ 8 rules compared — 1 discrepancies found
+[2026-06-23 18:28:47] 
+Comparing page: /login (3 rules)
+[2026-06-23 18:28:52]   ⚠️ Server busy (Error code: 503 - {'error': {'message': 'llama-3.3-70b-versatile is currently over capacity. Please try again and back off exponentially. Visit https://groqstatus.com to see if there is an active incident.', 'type': 'internal_server_error'}}), retrying in 10s...
+[2026-06-23 18:39:35] Reading Groq API key...
+[2026-06-23 18:39:36] API key loaded ✅
+[2026-06-23 18:39:36] Loading guidelines: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\guidelines_parsed.json
+[2026-06-23 18:39:36] Loaded 116 guideline rules ✅
+[2026-06-23 18:39:36] Loading live UI data: D:\STUDIES\Internship\Vikas Anna\Assignment\2_extraction\json_data\live_ui_extracted.json
+[2026-06-23 18:39:36] Loaded 14 live pages ✅
+[2026-06-23 18:39:36] Found existing report with 8 results across 1 pages — will RESUME, skipping those ✅
+[2026-06-23 18:39:36] Guideline rules span 13 unique URLs
+[2026-06-23 18:39:36] Live UI data spans 14 unique URLs
+[2026-06-23 18:39:36] 
+Skipping page: / (already in existing report) ⏭️
+[2026-06-23 18:39:36] 
+Comparing page: /login (3 rules)
+[2026-06-23 18:39:36]   ❌ DAILY TOKEN QUOTA EXHAUSTED. Stopping for now — progress is saved. Run again later to resume. (Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kvfg0ak9f7sb8t1kr4dkna1b` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 98870, Requested 7286. Please try again in 1h28m38.784s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}})
+[2026-06-23 18:39:36] 
+⏸️  Comparison paused (quota limit) — resume by running again later.
+[2026-06-23 18:39:36]    Total rules checked : 8
+[2026-06-23 18:39:36]    Discrepancies found : 1
+[2026-06-23 18:39:36]    Passed              : 7
+[2026-06-23 18:39:36]    Pages done          : 1 / 13
+[2026-06-23 18:39:36]    Pages remaining     : ['/dashboard/action-items', '/dashboard/announcements', '/dashboard/contact', '/dashboard/facilities', '/dashboard/faqs', '/dashboard/my-applications', '/dashboard/settings', '/dashboard/tickets', '/dashboard/tickets#new-ticket-panel', '/login', '/privacy', '/terms']
+[2026-06-23 18:39:36]    Saved to            : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\discrepancy_report.json
+[2026-06-23 18:39:50] Reading Groq API key...
+[2026-06-23 18:39:51] API key loaded ✅
+[2026-06-23 18:39:51] Loading guidelines: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\guidelines_parsed.json
+[2026-06-23 18:39:51] Loaded 116 guideline rules ✅
+[2026-06-23 18:39:51] Loading live UI data: D:\STUDIES\Internship\Vikas Anna\Assignment\2_extraction\json_data\live_ui_extracted.json
+[2026-06-23 18:39:51] Loaded 14 live pages ✅
+[2026-06-23 18:39:51] Found existing report with 8 results across 1 pages — will RESUME, skipping those ✅
+[2026-06-23 18:39:51] Guideline rules span 13 unique URLs
+[2026-06-23 18:39:51] Live UI data spans 14 unique URLs
+[2026-06-23 18:39:51] 
+Skipping page: / (already in existing report) ⏭️
+[2026-06-23 18:39:51] 
+Comparing page: /login (3 rules)
+[2026-06-23 18:39:54]   ✅ 3 rules compared — 1 discrepancies found
+[2026-06-23 18:39:55] 
+Comparing page: /dashboard/my-applications (40 rules)
+[2026-06-23 18:40:30]   ✅ 40 rules compared — 1 discrepancies found
+[2026-06-23 18:40:31] 
+Comparing page: /dashboard/facilities (14 rules)
+[2026-06-23 18:41:06]   ⚠️ Server busy (Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kvjj0fr9fpwa4b5tsfpwhzrd` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 4867, Requested 8995. Please try again in 9.31s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}), retrying in 10s...
+[2026-06-23 18:41:19]   ✅ 14 rules compared — 1 discrepancies found
+[2026-06-23 18:41:20] 
+Comparing page: /dashboard/action-items (10 rules)
+[2026-06-23 18:41:52]   ✅ 10 rules compared — 0 discrepancies found
+[2026-06-23 18:41:53] 
+Comparing page: /dashboard/announcements (8 rules)
+[2026-06-23 18:42:07]   ✅ 8 rules compared — 2 discrepancies found
+[2026-06-23 18:42:08] 
+Comparing page: /dashboard/faqs (2 rules)
+[2026-06-23 18:42:18]   ✅ 2 rules compared — 1 discrepancies found
+[2026-06-23 18:42:19] 
+Comparing page: /dashboard/tickets (2 rules)
+[2026-06-23 18:42:21]   ✅ 2 rules compared — 0 discrepancies found
+[2026-06-23 18:42:22] 
+Comparing page: /dashboard/tickets#new-ticket-panel (7 rules)
+[2026-06-23 18:42:43]   ✅ 7 rules compared — 1 discrepancies found
+[2026-06-23 18:42:44] 
+Comparing page: /dashboard/contact (6 rules)
+[2026-06-23 18:42:45]   ✅ 6 rules compared — 1 discrepancies found
+[2026-06-23 18:42:46] 
+Comparing page: /dashboard/settings (13 rules)
+[2026-06-23 18:43:10]   ✅ 13 rules compared — 0 discrepancies found
+[2026-06-23 18:43:11] 
+Comparing page: /privacy (1 rules)
+[2026-06-23 18:43:12]   ✅ 1 rules compared — 0 discrepancies found
+[2026-06-23 18:43:13] 
+Comparing page: /terms (2 rules)
+[2026-06-23 18:43:39]   ⚠️ Server busy (Error code: 503 - {'error': {'message': 'llama-3.3-70b-versatile is currently over capacity. Please try again and back off exponentially. Visit https://groqstatus.com to see if there is an active incident.', 'type': 'internal_server_error'}}), retrying in 10s...
+[2026-06-23 18:43:57]   ✅ 2 rules compared — 0 discrepancies found
+[2026-06-23 18:43:58] 
+✅ Comparison complete!
+[2026-06-23 18:43:58]    Total rules checked : 116
+[2026-06-23 18:43:58]    Discrepancies found : 9
+[2026-06-23 18:43:58]    Passed              : 107
+[2026-06-23 18:43:58]    Pages done          : 13 / 13
+[2026-06-23 18:43:58]    Saved to            : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\discrepancy_report.json
+[2026-06-23 22:28:25] Reading Groq API key...
+[2026-06-23 22:28:25] API key loaded ✅
+[2026-06-23 22:28:25] Loading guidelines: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\guidelines_parsed.json
+[2026-06-23 22:28:25] Loaded 116 guideline rules ✅
+[2026-06-23 22:28:25] Loading live UI data: D:\STUDIES\Internship\Vikas Anna\Assignment\2_extraction\json_data\live_ui_extracted.json
+[2026-06-23 22:28:25] Loaded 14 live pages ✅
+[2026-06-23 22:28:25] Guideline rules span 13 unique URLs
+[2026-06-23 22:28:25] Live UI data spans 14 unique URLs
+[2026-06-23 22:28:25] 
+Comparing page: / (8 rules)
+[2026-06-23 22:28:28]   ✅ 8 rules compared — 1 discrepancies found
+[2026-06-23 22:28:29] 
+Comparing page: /login (3 rules)
+[2026-06-23 22:28:53]   ✅ 3 rules compared — 1 discrepancies found
+[2026-06-23 22:28:54] 
+Comparing page: /dashboard/my-applications (40 rules)
+[2026-06-23 22:29:31]   ✅ 40 rules compared — 1 discrepancies found
+[2026-06-23 22:29:32] 
+Comparing page: /dashboard/facilities (14 rules)
+[2026-06-23 22:29:59]   ✅ 14 rules compared — 0 discrepancies found
+[2026-06-23 22:30:00] 
+Comparing page: /dashboard/action-items (10 rules)
+[2026-06-23 22:30:34]   ✅ 10 rules compared — 0 discrepancies found
+[2026-06-23 22:30:35] 
+Comparing page: /dashboard/announcements (8 rules)
+[2026-06-23 22:30:53]   ✅ 8 rules compared — 2 discrepancies found
+[2026-06-23 22:30:54] 
+Comparing page: /dashboard/faqs (2 rules)
+[2026-06-23 22:31:36]   ✅ 2 rules compared — 1 discrepancies found
+[2026-06-23 22:31:37] 
+Comparing page: /dashboard/tickets (2 rules)
+[2026-06-23 22:31:55]   ✅ 2 rules compared — 1 discrepancies found
+[2026-06-23 22:31:56] 
+Comparing page: /dashboard/tickets#new-ticket-panel (7 rules)
+[2026-06-23 22:31:58]   ✅ 7 rules compared — 0 discrepancies found
+[2026-06-23 22:31:59] 
+Comparing page: /dashboard/contact (6 rules)
+[2026-06-23 22:32:38]   ✅ 6 rules compared — 2 discrepancies found
+[2026-06-23 22:32:39] 
+Comparing page: /dashboard/settings (13 rules)
+[2026-06-23 22:32:43]   ✅ 13 rules compared — 0 discrepancies found
+[2026-06-23 22:32:44] 
+Comparing page: /privacy (1 rules)
+[2026-06-23 22:32:48]   ✅ 1 rules compared — 0 discrepancies found
+[2026-06-23 22:32:49] 
+Comparing page: /terms (2 rules)
+[2026-06-23 22:33:18]   ✅ 2 rules compared — 0 discrepancies found
+[2026-06-23 22:33:19] 
+✅ Comparison complete!
+[2026-06-23 22:33:19]    Total rules checked : 116
+[2026-06-23 22:33:19]    Discrepancies found : 9
+[2026-06-23 22:33:19]    Passed              : 107
+[2026-06-23 22:33:19]    Pages done          : 13 / 13
+[2026-06-23 22:33:19]    Saved to            : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\discrepancy_report.json

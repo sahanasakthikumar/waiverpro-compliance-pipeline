@@ -1,0 +1,52 @@
+[2026-06-23 11:01:39] Loading guidelines_parsed.json for round 3 fixes...
+[2026-06-23 11:01:39]   Fixed RULE-090: page_url '/dashboard/tickets' -> '/dashboard/tickets#new-ticket-panel' (manually verified match)
+[2026-06-23 11:01:39]   Fixed RULE-091: page_url '/dashboard/tickets' -> '/dashboard/tickets#new-ticket-panel' (manually verified match)
+[2026-06-23 11:01:39]   Fixed RULE-092: page_url '/dashboard/tickets' -> '/dashboard/tickets#new-ticket-panel' (manually verified match)
+[2026-06-23 11:01:39] Total rules fixed: 3
+[2026-06-23 11:01:39] ✅ Patched file saved: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\guidelines_parsed.json
+[2026-06-23 11:01:39] 
+[2026-06-23 11:01:39] ======================================================================
+[2026-06-23 11:01:39] MANUALLY VERIFIED NON-ISSUES (documented for the final report/README):
+[2026-06-23 11:01:39] ======================================================================
+[2026-06-23 11:01:39] RULE-011 (Forgot your password? - link vs button):
+[2026-06-23 11:01:39]   Verified by user: PDF screenshot and live site screenshot are pixel-
+[2026-06-23 11:01:39]   identical in text, position, and styling. The guideline's word 'link'
+[2026-06-23 11:01:39]   refers to clickable behavior, not a literal HTML <a> tag requirement.
+[2026-06-23 11:01:39]   The live <button> is styled identically to a link. NOT A BUG.
+[2026-06-23 11:01:39] 
+[2026-06-23 11:01:39] RULE-077, RULE-078 (Active/Upcoming status badges missing):
+[2026-06-23 11:01:39]   Verified by user: guideline text reads 'a status badge — Active,
+[2026-06-23 11:01:39]   Upcoming, or Expired' (an OR list of possible values, not a
+[2026-06-23 11:01:39]   requirement that all three appear simultaneously). All current live
+[2026-06-23 11:01:39]   announcements happen to be Expired. NOT A BUG - correct behavior.
+[2026-06-23 11:01:39] 
+[2026-06-23 11:01:39] RULE-083 (Announcements search placeholder):
+[2026-06-23 11:01:39]   Verified by user: side-by-side comparison of guideline and live site
+[2026-06-23 11:01:39]   shows identical search box presentation. NOT A BUG.
+[2026-06-23 11:01:39] ======================================================================
+[2026-06-23 15:09:01] Loading guidelines_parsed.json for round 3 fixes...
+[2026-06-23 15:09:01]   Fixed RULE-090: page_url '/dashboard/tickets#new-ticket-panel' -> '/dashboard/tickets#new-ticket-panel' (manually verified match)
+[2026-06-23 15:09:01]   Fixed RULE-091: page_url '/dashboard/tickets#new-ticket-panel' -> '/dashboard/tickets#new-ticket-panel' (manually verified match)
+[2026-06-23 15:09:01]   Fixed RULE-092: page_url '/dashboard/tickets#new-ticket-panel' -> '/dashboard/tickets#new-ticket-panel' (manually verified match)
+[2026-06-23 15:09:01] Total rules fixed: 3
+[2026-06-23 15:09:01] ✅ Patched file saved: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\guidelines_parsed.json
+[2026-06-23 15:09:01] 
+[2026-06-23 15:09:01] ======================================================================
+[2026-06-23 15:09:01] MANUALLY VERIFIED NON-ISSUES (documented for the final report/README):
+[2026-06-23 15:09:01] ======================================================================
+[2026-06-23 15:09:01] RULE-011 (Forgot your password? - link vs button):
+[2026-06-23 15:09:01]   Verified by user: PDF screenshot and live site screenshot are pixel-
+[2026-06-23 15:09:01]   identical in text, position, and styling. The guideline's word 'link'
+[2026-06-23 15:09:01]   refers to clickable behavior, not a literal HTML <a> tag requirement.
+[2026-06-23 15:09:01]   The live <button> is styled identically to a link. NOT A BUG.
+[2026-06-23 15:09:01] 
+[2026-06-23 15:09:01] RULE-077, RULE-078 (Active/Upcoming status badges missing):
+[2026-06-23 15:09:01]   Verified by user: guideline text reads 'a status badge — Active,
+[2026-06-23 15:09:01]   Upcoming, or Expired' (an OR list of possible values, not a
+[2026-06-23 15:09:01]   requirement that all three appear simultaneously). All current live
+[2026-06-23 15:09:01]   announcements happen to be Expired. NOT A BUG - correct behavior.
+[2026-06-23 15:09:01] 
+[2026-06-23 15:09:01] RULE-083 (Announcements search placeholder):
+[2026-06-23 15:09:01]   Verified by user: side-by-side comparison of guideline and live site
+[2026-06-23 15:09:01]   shows identical search box presentation. NOT A BUG.
+[2026-06-23 15:09:01] ======================================================================

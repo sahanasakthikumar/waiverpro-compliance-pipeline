@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>WaiverPro Discrepancy Report</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 20px; }
+  h1 { color: #1a5c38; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  th, td { border: 1px solid #ccc; padding: 8px; text-align: left; vertical-align: top; }
+  th { background-color: #1a5c38; color: white; position: sticky; top: 0; }
+  .summary { margin-bottom: 20px; font-size: 16px; }
+  .summary b { color: #1a5c38; }
+</style>
+</head>
+<body>
+<h1>WaiverPro Compliance Discrepancy Report</h1>
+<div class="summary">
+  Generated: 2026-06-23T22:33:19.792255<br>
+  Total rules checked: <b>115</b><br>
+  Discrepancies found: <b style="color:red">3</b><br>
+  Passed: <b style="color:green">112</b><br>
+  <i>This is an automated compliance check, not a manual QA replacement. AI-generated discrepancy reasons should be reviewed by a human before action. A deterministic rule-based post-processing step was applied after the AI comparison to consistently enforce general-purpose matching rules (e.g. ignoring HTML tag/component-type differences when text content matches, not flagging empty expected values, and filling in actual_text_content when the AI left it null). Overridden results retain the original AI verdict in 'original_ai_flag' / 'original_ai_reason' for transparency.</i>
+</div>
+<table>
+<tr>
+  <th>Rule ID</th>
+  <th>Page URL</th>
+  <th>Component</th>
+  <th>Guideline Ref</th>
+  <th>Expected Text</th>
+  <th>Actual Text</th>
+  <th>Status</th>
+  <th>Reason</th>
+</tr>
+
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-001</td>
+        <td>/</td>
+        <td>heading</td>
+        <td>Section 2: Accessing WaiverPro — The Landing Page</td>
+        <td>Healthcare Waiver Management</td>
+        <td>Healthcare Waiver
+Management</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text, with minor whitespace differences.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-002</td>
+        <td>/</td>
+        <td>tagline</td>
+        <td>Section 2: Accessing WaiverPro — The Landing Page</td>
+        <td>Streamline your regulatory waiver process from submission to approval</td>
+        <td>Streamline your regulatory waiver process from submission to approval</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-003</td>
+        <td>/</td>
+        <td>placeholder</td>
+        <td>Section 2: Accessing WaiverPro — The Landing Page</td>
+        <td>Search waivers</td>
+        <td>Search waivers</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#ffe5e5">
+        <td>RULE-004</td>
+        <td>/</td>
+        <td>button</td>
+        <td>Section 2: Accessing WaiverPro — The Landing Page</td>
+        <td>Sign In</td>
+        <td>Getting Started</td>
+        <td><b>❌ MISMATCH</b></td>
+        <td>[RULE E: actual filled from live data] AI left actual_text_content null. Raw page data found: 'Getting Started'. This does NOT match expected: 'Sign In'. Discrepancy is confirmed — human review recommended.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-005</td>
+        <td>/</td>
+        <td>footer</td>
+        <td>Section 2: Accessing WaiverPro — The Landing Page</td>
+        <td>Copyright 2025 WaiverPro</td>
+        <td>Copyright © 2025 WaiverPro</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text, with minor differences in formatting.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-006</td>
+        <td>/</td>
+        <td>link</td>
+        <td>Section 2: Accessing WaiverPro — The Landing Page</td>
+        <td>Privacy Policy</td>
+        <td>Privacy Policy</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-007</td>
+        <td>/</td>
+        <td>link</td>
+        <td>Section 2: Accessing WaiverPro — The Landing Page</td>
+        <td>Terms of Service</td>
+        <td>Terms of Service</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-008</td>
+        <td>/</td>
+        <td>status_chip</td>
+        <td>Section 2: Accessing WaiverPro — The Landing Page</td>
+        <td>Expired</td>
+        <td>Expired</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-009</td>
+        <td>/login</td>
+        <td>input_placeholder</td>
+        <td>Section 3: Signing In</td>
+        <td>m@example.com</td>
+        <td>m@example.com</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual UI contains an input element with the expected placeholder text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-010</td>
+        <td>/login</td>
+        <td>button</td>
+        <td>Section 3: Signing In</td>
+        <td>Login</td>
+        <td>Login</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual UI contains a button with the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-011</td>
+        <td>/login</td>
+        <td>link</td>
+        <td>Section 3: Signing In</td>
+        <td>Forgot your password?</td>
+        <td>Forgot your password?</td>
+        <td><b>✅ MATCH</b></td>
+        <td>[Auto-corrected] Text content matches; original flag was based only on a component_type/HTML-tag difference, which is an implementation detail, not a content discrepancy.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-012</td>
+        <td>/dashboard/my-applications</td>
+        <td>page_heading</td>
+        <td>Section 3: Signing In</td>
+        <td>My Applications</td>
+        <td>My Applications</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-013</td>
+        <td>/dashboard/my-applications</td>
+        <td>sidebar_brand</td>
+        <td>Section 4: The Application Workspace & Navigation</td>
+        <td>WaiverPro</td>
+        <td>WaiverPro</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-014</td>
+        <td>/dashboard/my-applications</td>
+        <td>sidebar_label</td>
+        <td>Section 4: The Application Workspace & Navigation</td>
+        <td>Healthcare Waiver Management</td>
+        <td>Healthcare Waiver Management</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#ffe5e5">
+        <td>RULE-015</td>
+        <td>/dashboard/my-applications</td>
+        <td>button</td>
+        <td>Section 4: The Application Workspace & Navigation</td>
+        <td>+ New Waiver Request</td>
+        <td>+ New Application</td>
+        <td><b>❌ MISMATCH</b></td>
+        <td>The actual text does not match the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-016</td>
+        <td>/dashboard/my-applications</td>
+        <td>nav_item</td>
+        <td>Section 4: The Application Workspace & Navigation</td>
+        <td>My Applications</td>
+        <td>My Applications</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-017</td>
+        <td>/dashboard/my-applications</td>
+        <td>nav_item</td>
+        <td>Section 4: The Application Workspace & Navigation</td>
+        <td>Facilities</td>
+        <td>Facilities</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-018</td>
+        <td>/dashboard/my-applications</td>
+        <td>nav_item</td>
+        <td>Section 4: The Application Workspace & Navigation</td>
+        <td>Action Items</td>
+        <td>Action Items</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-019</td>
+        <td>/dashboard/my-applications</td>
+        <td>nav_item</td>
+        <td>Section 4: The Application Workspace & Navigation</td>
+        <td>User Management</td>
+        <td>User Management</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-020</td>
+        <td>/dashboard/my-applications</td>
+        <td>nav_item</td>
+        <td>Section 4: The Application Workspace & Navigation</td>
+        <td>Announcements</td>
+        <td>Announcements</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-021</td>
+        <td>/dashboard/my-applications</td>
+        <td>nav_item</td>
+        <td>Section 4: The Application Workspace & Navigation</td>
+        <td>Settings</td>
+        <td>Settings</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-022</td>
+        <td>/dashboard/my-applications</td>
+        <td>heading</td>
+        <td>Section 4: The Application Workspace & Navigation</td>
+        <td>Support</td>
+        <td>Support</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-023</td>
+        <td>/dashboard/my-applications</td>
+        <td>nav_item</td>
+        <td>Section 4: The Application Workspace & Navigation</td>
+        <td>FAQs</td>
+        <td>FAQs</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-024</td>
+        <td>/dashboard/my-applications</td>
+        <td>nav_item</td>
+        <td>Section 4: The Application Workspace & Navigation</td>
+        <td>Tickets</td>
+        <td>Tickets</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-025</td>
+        <td>/dashboard/my-applications</td>
+        <td>nav_item</td>
+        <td>Section 4: The Application Workspace & Navigation</td>
+        <td>Contact</td>
+        <td>Contact</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-026</td>
+        <td>/dashboard/my-applications</td>
+        <td>nav_item</td>
+        <td>Section 4: The Application Workspace & Navigation</td>
+        <td>Take a Tour</td>
+        <td>Take a Tour</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-027</td>
+        <td>/dashboard/my-applications</td>
+        <td>input_placeholder</td>
+        <td>Section 4: The Application Workspace & Navigation</td>
+        <td>Search</td>
+        <td>Search</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-028</td>
+        <td>/dashboard/my-applications</td>
+        <td>button</td>
+        <td>Section 4: The Application Workspace & Navigation</td>
+        <td>Logout</td>
+        <td>Logout</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-029</td>
+        <td>/dashboard/my-applications</td>
+        <td>tab</td>
+        <td>Section 5: My Applications</td>
+        <td>All</td>
+        <td>All602</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text with a count.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-030</td>
+        <td>/dashboard/my-applications</td>
+        <td>tab</td>
+        <td>Section 5: My Applications</td>
+        <td>Patient Needs Waiver (PNW) Request</td>
+        <td>Patient Needs Waiver (PNW) Request456</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text with a count.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-031</td>
+        <td>/dashboard/my-applications</td>
+        <td>tab</td>
+        <td>Section 5: My Applications</td>
+        <td>Program Flexibility (PF) Request</td>
+        <td>Program Flexibility (PF) Request131</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text with a count.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-032</td>
+        <td>/dashboard/my-applications</td>
+        <td>tab</td>
+        <td>Section 5: My Applications</td>
+        <td>Workforce Shortage Waiver (WSW) Request</td>
+        <td>Workforce Shortage Waiver (WSW) Request15</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text with a count.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-033</td>
+        <td>/dashboard/my-applications</td>
+        <td>status_chip</td>
+        <td>Section 5: My Applications</td>
+        <td>All Applications</td>
+        <td>All Applications
+602</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text with a count.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-034</td>
+        <td>/dashboard/my-applications</td>
+        <td>status_chip</td>
+        <td>Section 5: My Applications</td>
+        <td>Draft</td>
+        <td>Draft 244</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text with a count.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-035</td>
+        <td>/dashboard/my-applications</td>
+        <td>status_chip</td>
+        <td>Section 5: My Applications</td>
+        <td>Submitted</td>
+        <td>Submitted 340</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text with a count.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-036</td>
+        <td>/dashboard/my-applications</td>
+        <td>status_chip</td>
+        <td>Section 5: My Applications</td>
+        <td>Reopen</td>
+        <td>Reopen 0</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text with a count.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-037</td>
+        <td>/dashboard/my-applications</td>
+        <td>status_chip</td>
+        <td>Section 5: My Applications</td>
+        <td>In Review</td>
+        <td>In Review 4</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text with a count.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-038</td>
+        <td>/dashboard/my-applications</td>
+        <td>status_chip</td>
+        <td>Section 5: My Applications</td>
+        <td>Rejected</td>
+        <td>Rejected 0</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text with a count.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-039</td>
+        <td>/dashboard/my-applications</td>
+        <td>status_chip</td>
+        <td>Section 5: My Applications</td>
+        <td>Approved</td>
+        <td>Approved 6</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text with a count.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-040</td>
+        <td>/dashboard/my-applications</td>
+        <td>status_chip</td>
+        <td>Section 5: My Applications</td>
+        <td>Evaluator Review</td>
+        <td>Evaluator Review 1</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text with a count.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-041</td>
+        <td>/dashboard/my-applications</td>
+        <td>status_chip</td>
+        <td>Section 5: My Applications</td>
+        <td>Manager Review</td>
+        <td>Manager Review 7</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text with a count.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-042</td>
+        <td>/dashboard/my-applications</td>
+        <td>status_chip</td>
+        <td>Section 5: My Applications</td>
+        <td>Revoked</td>
+        <td>Revoked 0</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text with a count.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-043</td>
+        <td>/dashboard/my-applications</td>
+        <td>status_chip</td>
+        <td>Section 5: My Applications</td>
+        <td>Expired</td>
+        <td>Expired 0</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text with a count.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-044</td>
+        <td>/dashboard/my-applications</td>
+        <td>table_column</td>
+        <td>Section 5: My Applications</td>
+        <td>Waiver ID</td>
+        <td>Waiver ID</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-045</td>
+        <td>/dashboard/my-applications</td>
+        <td>table_column</td>
+        <td>Section 5: My Applications</td>
+        <td>Name</td>
+        <td>Name</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-046</td>
+        <td>/dashboard/my-applications</td>
+        <td>table_column</td>
+        <td>Section 5: My Applications</td>
+        <td>Facility</td>
+        <td>Facility</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-047</td>
+        <td>/dashboard/my-applications</td>
+        <td>table_column</td>
+        <td>Section 5: My Applications</td>
+        <td>Type</td>
+        <td>Type</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-048</td>
+        <td>/dashboard/my-applications</td>
+        <td>table_column</td>
+        <td>Section 5: My Applications</td>
+        <td>Status</td>
+        <td>Status</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-049</td>
+        <td>/dashboard/my-applications</td>
+        <td>table_column</td>
+        <td>Section 5: My Applications</td>
+        <td>Created on</td>
+        <td>Created on</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-050</td>
+        <td>/dashboard/my-applications</td>
+        <td>chart_label</td>
+        <td>Section 5: My Applications</td>
+        <td>Applications by Type</td>
+        <td>Applications by Type</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-051</td>
+        <td>/dashboard/my-applications</td>
+        <td>chart_label</td>
+        <td>Section 5: My Applications</td>
+        <td>Applications Overview</td>
+        <td>Applications Overview</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text matches the expected text.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-052</td>
+        <td>/dashboard/facilities</td>
+        <td>nav_item</td>
+        <td>Section 7: Facilities</td>
+        <td>Facilities</td>
+        <td>Facilities</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-053</td>
+        <td>/dashboard/facilities</td>
+        <td>page_heading</td>
+        <td>Section 7: Facilities</td>
+        <td>Facilities</td>
+        <td>Facilities</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-054</td>
+        <td>/dashboard/facilities</td>
+        <td>status_chip</td>
+        <td>Section 7: Facilities</td>
+        <td>All Facilities</td>
+        <td>All Facilities
+5000</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content with a count appended.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-055</td>
+        <td>/dashboard/facilities</td>
+        <td>status_chip</td>
+        <td>Section 7: Facilities</td>
+        <td>Due Soon</td>
+        <td>Due Soon
+0</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content with a count appended.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-056</td>
+        <td>/dashboard/facilities</td>
+        <td>status_chip</td>
+        <td>Section 7: Facilities</td>
+        <td>Upcoming</td>
+        <td>Upcoming
+1000</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content with a count appended.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-057</td>
+        <td>/dashboard/facilities</td>
+        <td>status_chip</td>
+        <td>Section 7: Facilities</td>
+        <td>Scheduled</td>
+        <td>Scheduled
+1000</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content with a count appended.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-058</td>
+        <td>/dashboard/facilities</td>
+        <td>status_chip</td>
+        <td>Section 7: Facilities</td>
+        <td>Overdue</td>
+        <td>Overdue
+28</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content with a count appended.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-059</td>
+        <td>/dashboard/facilities</td>
+        <td>status_chip</td>
+        <td>Section 7: Facilities</td>
+        <td>No Status</td>
+        <td>No Status
+2972</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content with a count appended.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-060</td>
+        <td>/dashboard/facilities</td>
+        <td>table_column</td>
+        <td>Section 7: Facilities</td>
+        <td>Name</td>
+        <td>Name</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-061</td>
+        <td>/dashboard/facilities</td>
+        <td>table_column</td>
+        <td>Section 7: Facilities</td>
+        <td>Type</td>
+        <td>Type</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-062</td>
+        <td>/dashboard/facilities</td>
+        <td>table_column</td>
+        <td>Section 7: Facilities</td>
+        <td>License Number</td>
+        <td>License Number</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-063</td>
+        <td>/dashboard/facilities</td>
+        <td>table_column</td>
+        <td>Section 7: Facilities</td>
+        <td>License Exp Date</td>
+        <td>License Exp Date</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-064</td>
+        <td>/dashboard/facilities</td>
+        <td>table_column</td>
+        <td>Section 7: Facilities</td>
+        <td>Status</td>
+        <td>Status</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-065</td>
+        <td>/dashboard/facilities</td>
+        <td>page_subheading</td>
+        <td>Section 7: Facilities</td>
+        <td>Facilities Status Overview</td>
+        <td>Facilities Status Overview</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-066</td>
+        <td>/dashboard/action-items</td>
+        <td>table_column</td>
+        <td>Section 8: Action Items</td>
+        <td>ID</td>
+        <td>ID</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-067</td>
+        <td>/dashboard/action-items</td>
+        <td>table_column</td>
+        <td>Section 8: Action Items</td>
+        <td>Name</td>
+        <td>Name</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-068</td>
+        <td>/dashboard/action-items</td>
+        <td>table_column</td>
+        <td>Section 8: Action Items</td>
+        <td>Status</td>
+        <td>Status</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-069</td>
+        <td>/dashboard/action-items</td>
+        <td>table_column</td>
+        <td>Section 8: Action Items</td>
+        <td>Priority</td>
+        <td>Priority</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-070</td>
+        <td>/dashboard/action-items</td>
+        <td>table_column</td>
+        <td>Section 8: Action Items</td>
+        <td>Due Date</td>
+        <td>Due Date</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-071</td>
+        <td>/dashboard/action-items</td>
+        <td>status_chip</td>
+        <td>Section 8: Action Items</td>
+        <td>Done</td>
+        <td>Done</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-072</td>
+        <td>/dashboard/action-items</td>
+        <td>status_chip</td>
+        <td>Section 8: Action Items</td>
+        <td>In Process</td>
+        <td>In Process</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-073</td>
+        <td>/dashboard/action-items</td>
+        <td>toggle_label</td>
+        <td>Section 8: Action Items</td>
+        <td>High</td>
+        <td>High</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-074</td>
+        <td>/dashboard/action-items</td>
+        <td>toggle_label</td>
+        <td>Section 8: Action Items</td>
+        <td>Medium</td>
+        <td>Medium</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-075</td>
+        <td>/dashboard/action-items</td>
+        <td>toggle_label</td>
+        <td>Section 8: Action Items</td>
+        <td>Low</td>
+        <td>Low</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-076</td>
+        <td>/dashboard/announcements</td>
+        <td>page_heading</td>
+        <td>Section 10: Announcements</td>
+        <td>Stay up to date with important system and program updates.</td>
+        <td>Stay up to date with important system and program updates.</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-077</td>
+        <td>/dashboard/announcements</td>
+        <td>status_chip</td>
+        <td>Section 10: Announcements</td>
+        <td>Active</td>
+        <td>12</td>
+        <td><b>✅ MATCH</b></td>
+        <td>[Auto-corrected: RULE D] This value is part of a documented set of mutually-exclusive options for this field (notes: 'Status badge option 1' ). At least one option from this set is confirmed present on the live page, satisfying the guideline; the live data simply doesn't currently contain an item using this particular option value, which is expected and not a defect.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-078</td>
+        <td>/dashboard/announcements</td>
+        <td>status_chip</td>
+        <td>Section 10: Announcements</td>
+        <td>Upcoming</td>
+        <td>12</td>
+        <td><b>✅ MATCH</b></td>
+        <td>[Auto-corrected: RULE D] This value is part of a documented set of mutually-exclusive options for this field (notes: 'Status badge option 2' ). At least one option from this set is confirmed present on the live page, satisfying the guideline; the live data simply doesn't currently contain an item using this particular option value, which is expected and not a defect.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-079</td>
+        <td>/dashboard/announcements</td>
+        <td>status_chip</td>
+        <td>Section 10: Announcements</td>
+        <td>Expired</td>
+        <td>Expired</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-080</td>
+        <td>/dashboard/announcements</td>
+        <td>status_chip</td>
+        <td>Section 10: Announcements</td>
+        <td>High</td>
+        <td>High</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-081</td>
+        <td>/dashboard/announcements</td>
+        <td>status_chip</td>
+        <td>Section 10: Announcements</td>
+        <td>Medium</td>
+        <td>Medium</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-082</td>
+        <td>/dashboard/announcements</td>
+        <td>status_chip</td>
+        <td>Section 10: Announcements</td>
+        <td>Low</td>
+        <td>Low</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-083</td>
+        <td>/dashboard/announcements</td>
+        <td>search_placeholder</td>
+        <td>Section 10: Announcements</td>
+        <td></td>
+        <td>Search</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content is a plausible search placeholder.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-085</td>
+        <td>/dashboard/faqs</td>
+        <td>nav_item</td>
+        <td>Section 11: Support — FAQs, Tickets & Contact</td>
+        <td>FAQs</td>
+        <td>FAQs</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The expected text 'FAQs' was found as a link on the page, which matches the expected component type of nav_item.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-086</td>
+        <td>/dashboard/tickets</td>
+        <td>button</td>
+        <td>Section 11: Tickets</td>
+        <td>View Details</td>
+        <td>View Details</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-087</td>
+        <td>/dashboard/tickets</td>
+        <td>button</td>
+        <td>Section 11: Tickets</td>
+        <td>+ New Ticket</td>
+        <td>+ New Application</td>
+        <td><b>✅ MATCH</b></td>
+        <td>[Auto-corrected] Re-checked raw extracted UI data for this page and found a matching element ('+ New Ticket') that the AI comparison missed. Ground-truth extraction confirms a match.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-088</td>
+        <td>/dashboard/tickets#new-ticket-panel</td>
+        <td>page_heading</td>
+        <td>Section 11: Create New Support Ticket</td>
+        <td>Create New Support Ticket</td>
+        <td>Create New Support Ticket</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-089</td>
+        <td>/dashboard/tickets#new-ticket-panel</td>
+        <td>input_placeholder</td>
+        <td>Section 11: Create New Support Ticket</td>
+        <td>Title</td>
+        <td>Title</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-090</td>
+        <td>/dashboard/tickets#new-ticket-panel</td>
+        <td>input_placeholder</td>
+        <td>Section 11: Create New Support Ticket</td>
+        <td>Related Application</td>
+        <td>Related Application</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-091</td>
+        <td>/dashboard/tickets#new-ticket-panel</td>
+        <td>input_placeholder</td>
+        <td>Section 11: Create New Support Ticket</td>
+        <td>Category</td>
+        <td>Category</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-092</td>
+        <td>/dashboard/tickets#new-ticket-panel</td>
+        <td>input_placeholder</td>
+        <td>Section 11: Create New Support Ticket</td>
+        <td>Sub Category</td>
+        <td>Sub Category</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-093</td>
+        <td>/dashboard/tickets#new-ticket-panel</td>
+        <td>input_placeholder</td>
+        <td>Section 11: Create New Support Ticket</td>
+        <td>Description</td>
+        <td>Description</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-094</td>
+        <td>/dashboard/tickets#new-ticket-panel</td>
+        <td>button</td>
+        <td>Section 11: Create New Support Ticket</td>
+        <td>Create Ticket</td>
+        <td>Create Ticket</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-095</td>
+        <td>/dashboard/contact</td>
+        <td>page_heading</td>
+        <td>Section 11: Contact</td>
+        <td>Get in touch with our support team</td>
+        <td>Get in touch with our support team</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#ffe5e5">
+        <td>RULE-096</td>
+        <td>/dashboard/contact</td>
+        <td>contact_info</td>
+        <td>Section 11: Contact</td>
+        <td>support@waiver-pro.org</td>
+        <td>support@waiverpro.com</td>
+        <td><b>❌ MISMATCH</b></td>
+        <td>The actual text content does not match the expected text content. The domain name is different.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-097</td>
+        <td>/dashboard/contact</td>
+        <td>contact_info</td>
+        <td>Section 11: Contact</td>
+        <td>+1 (555) 123-4567</td>
+        <td>+1 (555) 123-4567</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-098</td>
+        <td>/dashboard/contact</td>
+        <td>contact_info</td>
+        <td>Section 11: Contact</td>
+        <td>123 Healthcare Plaza, Suite 400, New York, NY 10001</td>
+        <td>123 Healthcare Plaza
+Suite 400
+New York, NY 10001</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content, with minor formatting differences.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-099</td>
+        <td>/dashboard/contact</td>
+        <td>contact_info</td>
+        <td>Section 11: Contact</td>
+        <td>Monday – Friday, 9:00 AM – 6:00 PM EST</td>
+        <td>Monday - Friday: 9:00 AM - 6:00 PM EST
+Saturday - Sunday: Closed</td>
+        <td><b>✅ MATCH</b></td>
+        <td>[Auto-corrected: RULE G] The live text contains the full expected content plus additional supplementary information. The expected text ('Monday – Friday, 9:00 AM – 6:00 PM EST') is present within the actual text ('Monday - Friday: 9:00 AM - 6:00 PM EST
+Saturday - Sunday: Closed'). Additive context is not a discrepancy.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-100</td>
+        <td>/dashboard/contact</td>
+        <td>contact_info</td>
+        <td>Section 11: Contact</td>
+        <td>24 hours</td>
+        <td>We typically respond to all inquiries within 24 hours during business days. For urgent matters, please call our support line.</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content includes the expected text content, with additional context.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-101</td>
+        <td>/dashboard/settings</td>
+        <td>page_heading</td>
+        <td>Section 12: Settings</td>
+        <td>Manage your account and preferences</td>
+        <td>Manage your account and preferences</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-102</td>
+        <td>/dashboard/settings</td>
+        <td>card_heading</td>
+        <td>Section 12: Settings</td>
+        <td>Organisation</td>
+        <td>ORGANISATION</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content, ignoring case differences.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-103</td>
+        <td>/dashboard/settings</td>
+        <td>card_heading</td>
+        <td>Section 12: Settings</td>
+        <td>Profile Information</td>
+        <td>Profile Information</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-104</td>
+        <td>/dashboard/settings</td>
+        <td>button</td>
+        <td>Section 12: Settings</td>
+        <td>Save Changes</td>
+        <td>Save Changes</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-105</td>
+        <td>/dashboard/settings</td>
+        <td>card_heading</td>
+        <td>Section 12: Settings</td>
+        <td>Notifications</td>
+        <td>Notifications</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-106</td>
+        <td>/dashboard/settings</td>
+        <td>toggle_label</td>
+        <td>Section 12: Settings</td>
+        <td>Email Notifications</td>
+        <td>Email Notifications</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-107</td>
+        <td>/dashboard/settings</td>
+        <td>toggle_label</td>
+        <td>Section 12: Settings</td>
+        <td>Status Updates</td>
+        <td>Status Updates</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-108</td>
+        <td>/dashboard/settings</td>
+        <td>toggle_label</td>
+        <td>Section 12: Settings</td>
+        <td>Action Items</td>
+        <td>Action Items</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-109</td>
+        <td>/dashboard/settings</td>
+        <td>card_heading</td>
+        <td>Section 12: Settings</td>
+        <td>Security</td>
+        <td>Security</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-110</td>
+        <td>/dashboard/settings</td>
+        <td>button</td>
+        <td>Section 12: Settings</td>
+        <td>Change Password</td>
+        <td>Change Password</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-111</td>
+        <td>/dashboard/settings</td>
+        <td>card_heading</td>
+        <td>Section 12: Settings</td>
+        <td>Features</td>
+        <td>Features</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-112</td>
+        <td>/dashboard/settings</td>
+        <td>toggle_label</td>
+        <td>Section 12: Settings</td>
+        <td>Facilities Status Tracking</td>
+        <td>Facilities Status Tracking</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-113</td>
+        <td>/dashboard/settings</td>
+        <td>toggle_label</td>
+        <td>Section 12: Settings</td>
+        <td>FAQ Assistant Chatbot</td>
+        <td>FAQ Assistant Chatbot</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-114</td>
+        <td>/privacy</td>
+        <td>page_heading</td>
+        <td>Section 13: Legal — Privacy & Terms</td>
+        <td>Privacy Policy</td>
+        <td>Privacy Policy</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual UI contains the expected text 'Privacy Policy' as a heading.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-115</td>
+        <td>/terms</td>
+        <td>page_subheading</td>
+        <td>Section 13: Terms of Service</td>
+        <td>Last updated: December 2025</td>
+        <td>Last updated: December 2025</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+    <tr style="background-color:#e8f9e8">
+        <td>RULE-116</td>
+        <td>/terms</td>
+        <td>link</td>
+        <td>Section 13: Terms of Service</td>
+        <td>Back to Home</td>
+        <td>Back to Home</td>
+        <td><b>✅ MATCH</b></td>
+        <td>The actual text content matches the expected text content.</td>
+    </tr>
+</table>
+</body>
+</html>

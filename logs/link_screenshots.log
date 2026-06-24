@@ -1,0 +1,17 @@
+[2026-06-24 21:12:38] ============================================================
+[2026-06-24 21:12:38] Starting screenshot linking
+[2026-06-24 21:12:38] ============================================================
+[2026-06-24 21:12:38] Loading: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\discrepancy_report.json
+[2026-06-24 21:12:38] Total results: 115 | Flagged: 3
+[2026-06-24 21:12:38]   RULE-004: ✅ Linked → RULE-004_landing.png
+[2026-06-24 21:12:38]   RULE-015: ✅ Linked → RULE-015_my_applications.png
+[2026-06-24 21:12:38]   RULE-096: ✅ Linked → RULE-096_contact.png
+[2026-06-24 21:12:38] 
+✅ Done.
+[2026-06-24 21:12:38]    Flagged rules with screenshot linked : 3
+[2026-06-24 21:12:38]    Flagged rules missing screenshot     : 0
+[2026-06-24 21:12:38]    Updated report saved to              : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\discrepancy_report.json
+[2026-06-24 21:12:38]    Screenshots copied to                : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\screenshots_flagged
+[2026-06-24 21:12:38] 
+[2026-06-24 21:12:38] Pipeline reminder: run this script (step 4c) BEFORE 5_view_report.py
+[2026-06-24 21:12:38] so the CSV/HTML pick up the real screenshot_path values.

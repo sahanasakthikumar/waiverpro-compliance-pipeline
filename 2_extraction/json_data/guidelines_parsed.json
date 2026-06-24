@@ -1,0 +1,1171 @@
+{
+  "document": "WaiverPro User Guidelines & Reference Manual",
+  "version": "1.0",
+  "effective_date": "June 2026",
+  "total_rules": 116,
+  "extracted_at": "2026-06-23T10:40:21.060534",
+  "rules": [
+    {
+      "section_title": "Accessing WaiverPro — The Landing Page",
+      "component_type": "heading",
+      "expected_text_content": "Healthcare Waiver Management",
+      "notes": "Main heading on the landing page",
+      "section": "Section 2",
+      "page_url": "/",
+      "rule_id": "RULE-001",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Accessing WaiverPro — The Landing Page",
+      "component_type": "tagline",
+      "expected_text_content": "Streamline your regulatory waiver process from submission to approval",
+      "notes": "Tagline below the main heading",
+      "section": "Section 2",
+      "page_url": "/",
+      "rule_id": "RULE-002",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Accessing WaiverPro — The Landing Page",
+      "component_type": "placeholder",
+      "expected_text_content": "Search waivers",
+      "notes": "Placeholder text in the search box",
+      "section": "Section 2",
+      "page_url": "/",
+      "rule_id": "RULE-003",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Accessing WaiverPro — The Landing Page",
+      "component_type": "button",
+      "expected_text_content": "Sign In",
+      "notes": "Button in the top-right corner of the page",
+      "section": "Section 2",
+      "page_url": "/",
+      "rule_id": "RULE-004",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Accessing WaiverPro — The Landing Page",
+      "component_type": "footer",
+      "expected_text_content": "Copyright 2025 WaiverPro",
+      "notes": "Copyright notice in the footer",
+      "section": "Section 2",
+      "page_url": "/",
+      "rule_id": "RULE-005",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Accessing WaiverPro — The Landing Page",
+      "component_type": "link",
+      "expected_text_content": "Privacy Policy",
+      "notes": "Link in the footer",
+      "section": "Section 2",
+      "page_url": "/",
+      "rule_id": "RULE-006",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Accessing WaiverPro — The Landing Page",
+      "component_type": "link",
+      "expected_text_content": "Terms of Service",
+      "notes": "Link in the footer",
+      "section": "Section 2",
+      "page_url": "/",
+      "rule_id": "RULE-007",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Accessing WaiverPro — The Landing Page",
+      "component_type": "status_chip",
+      "expected_text_content": "Expired",
+      "notes": "Status note for a program that is not currently open",
+      "section": "Section 2",
+      "page_url": "/",
+      "rule_id": "RULE-008",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Signing In",
+      "component_type": "input_placeholder",
+      "expected_text_content": "m@example.com",
+      "notes": "Email input field placeholder",
+      "section": "Section 3",
+      "page_url": "/login",
+      "rule_id": "RULE-009",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Signing In",
+      "component_type": "button",
+      "expected_text_content": "Login",
+      "notes": "Sign-in button text",
+      "section": "Section 3",
+      "page_url": "/login",
+      "rule_id": "RULE-010",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Signing In",
+      "component_type": "link",
+      "expected_text_content": "Forgot your password?",
+      "notes": "Password recovery link text",
+      "section": "Section 3",
+      "page_url": "/login",
+      "rule_id": "RULE-011",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Signing In",
+      "component_type": "page_heading",
+      "expected_text_content": "My Applications",
+      "notes": "Dashboard heading after successful sign-in",
+      "section": "Section 3",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-012",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "The Application Workspace & Navigation",
+      "component_type": "sidebar_brand",
+      "expected_text_content": "WaiverPro",
+      "notes": "Brand name in the sidebar",
+      "section": "Section 4",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-013",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "The Application Workspace & Navigation",
+      "component_type": "sidebar_label",
+      "expected_text_content": "Healthcare Waiver Management",
+      "notes": "Label below the brand name",
+      "section": "Section 4",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-014",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "The Application Workspace & Navigation",
+      "component_type": "button",
+      "expected_text_content": "+ New Waiver Request",
+      "notes": "Primary action button in the sidebar",
+      "section": "Section 4",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-015",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "The Application Workspace & Navigation",
+      "component_type": "nav_item",
+      "expected_text_content": "My Applications",
+      "notes": "Navigation item in the sidebar",
+      "section": "Section 4",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-016",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "The Application Workspace & Navigation",
+      "component_type": "nav_item",
+      "expected_text_content": "Facilities",
+      "notes": "Navigation item in the sidebar",
+      "section": "Section 4",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-017",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "The Application Workspace & Navigation",
+      "component_type": "nav_item",
+      "expected_text_content": "Action Items",
+      "notes": "Navigation item in the sidebar",
+      "section": "Section 4",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-018",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "The Application Workspace & Navigation",
+      "component_type": "nav_item",
+      "expected_text_content": "User Management",
+      "notes": "Navigation item in the sidebar",
+      "section": "Section 4",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-019",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "The Application Workspace & Navigation",
+      "component_type": "nav_item",
+      "expected_text_content": "Announcements",
+      "notes": "Navigation item in the sidebar",
+      "section": "Section 4",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-020",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "The Application Workspace & Navigation",
+      "component_type": "nav_item",
+      "expected_text_content": "Settings",
+      "notes": "Navigation item in the sidebar",
+      "section": "Section 4",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-021",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "The Application Workspace & Navigation",
+      "component_type": "heading",
+      "expected_text_content": "Support",
+      "notes": "Heading in the sidebar",
+      "section": "Section 4",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-022",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "The Application Workspace & Navigation",
+      "component_type": "nav_item",
+      "expected_text_content": "FAQs",
+      "notes": "Navigation item under Support heading",
+      "section": "Section 4",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-023",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "The Application Workspace & Navigation",
+      "component_type": "nav_item",
+      "expected_text_content": "Tickets",
+      "notes": "Navigation item under Support heading",
+      "section": "Section 4",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-024",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "The Application Workspace & Navigation",
+      "component_type": "nav_item",
+      "expected_text_content": "Contact",
+      "notes": "Navigation item under Support heading",
+      "section": "Section 4",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-025",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "The Application Workspace & Navigation",
+      "component_type": "nav_item",
+      "expected_text_content": "Take a Tour",
+      "notes": "Navigation item under Support heading",
+      "section": "Section 4",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-026",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "The Application Workspace & Navigation",
+      "component_type": "input_placeholder",
+      "expected_text_content": "Search",
+      "notes": "Header search box, explicitly named 'Search' in Section 4 body text",
+      "section": "Section 4",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-027",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "The Application Workspace & Navigation",
+      "component_type": "button",
+      "expected_text_content": "Logout",
+      "notes": "Button in the account menu",
+      "section": "Section 4",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-028",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "My Applications",
+      "component_type": "tab",
+      "expected_text_content": "All",
+      "notes": "waiver-type tab",
+      "section": "Section 5",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-029",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "My Applications",
+      "component_type": "tab",
+      "expected_text_content": "Patient Needs Waiver (PNW) Request",
+      "notes": "waiver-type tab",
+      "section": "Section 5",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-030",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "My Applications",
+      "component_type": "tab",
+      "expected_text_content": "Program Flexibility (PF) Request",
+      "notes": "waiver-type tab",
+      "section": "Section 5",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-031",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "My Applications",
+      "component_type": "tab",
+      "expected_text_content": "Workforce Shortage Waiver (WSW) Request",
+      "notes": "waiver-type tab",
+      "section": "Section 5",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-032",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "My Applications",
+      "component_type": "status_chip",
+      "expected_text_content": "All Applications",
+      "notes": "status filter",
+      "section": "Section 5",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-033",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "My Applications",
+      "component_type": "status_chip",
+      "expected_text_content": "Draft",
+      "notes": "status filter",
+      "section": "Section 5",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-034",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "My Applications",
+      "component_type": "status_chip",
+      "expected_text_content": "Submitted",
+      "notes": "status filter",
+      "section": "Section 5",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-035",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "My Applications",
+      "component_type": "status_chip",
+      "expected_text_content": "Reopen",
+      "notes": "status filter",
+      "section": "Section 5",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-036",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "My Applications",
+      "component_type": "status_chip",
+      "expected_text_content": "In Review",
+      "notes": "status filter",
+      "section": "Section 5",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-037",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "My Applications",
+      "component_type": "status_chip",
+      "expected_text_content": "Rejected",
+      "notes": "status filter",
+      "section": "Section 5",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-038",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "My Applications",
+      "component_type": "status_chip",
+      "expected_text_content": "Approved",
+      "notes": "status filter",
+      "section": "Section 5",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-039",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "My Applications",
+      "component_type": "status_chip",
+      "expected_text_content": "Evaluator Review",
+      "notes": "status filter",
+      "section": "Section 5",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-040",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "My Applications",
+      "component_type": "status_chip",
+      "expected_text_content": "Manager Review",
+      "notes": "status filter",
+      "section": "Section 5",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-041",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "My Applications",
+      "component_type": "status_chip",
+      "expected_text_content": "Revoked",
+      "notes": "status filter",
+      "section": "Section 5",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-042",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "My Applications",
+      "component_type": "status_chip",
+      "expected_text_content": "Expired",
+      "notes": "status filter",
+      "section": "Section 5",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-043",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "My Applications",
+      "component_type": "table_column",
+      "expected_text_content": "Waiver ID",
+      "notes": "applications table column",
+      "section": "Section 5",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-044",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "My Applications",
+      "component_type": "table_column",
+      "expected_text_content": "Name",
+      "notes": "applications table column",
+      "section": "Section 5",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-045",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "My Applications",
+      "component_type": "table_column",
+      "expected_text_content": "Facility",
+      "notes": "applications table column",
+      "section": "Section 5",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-046",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "My Applications",
+      "component_type": "table_column",
+      "expected_text_content": "Type",
+      "notes": "applications table column",
+      "section": "Section 5",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-047",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "My Applications",
+      "component_type": "table_column",
+      "expected_text_content": "Status",
+      "notes": "applications table column",
+      "section": "Section 5",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-048",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "My Applications",
+      "component_type": "table_column",
+      "expected_text_content": "Created on",
+      "notes": "applications table column",
+      "section": "Section 5",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-049",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "My Applications",
+      "component_type": "chart_label",
+      "expected_text_content": "Applications by Type",
+      "notes": "summary chart label",
+      "section": "Section 5",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-050",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "My Applications",
+      "component_type": "chart_label",
+      "expected_text_content": "Applications Overview",
+      "notes": "summary chart label",
+      "section": "Section 5",
+      "page_url": "/dashboard/my-applications",
+      "rule_id": "RULE-051",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Facilities",
+      "component_type": "nav_item",
+      "expected_text_content": "Facilities",
+      "notes": "Navigation item",
+      "section": "Section 7",
+      "page_url": "/dashboard/facilities",
+      "rule_id": "RULE-052",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Facilities",
+      "component_type": "page_heading",
+      "expected_text_content": "Facilities",
+      "notes": "Page heading",
+      "section": "Section 7",
+      "page_url": "/dashboard/facilities",
+      "rule_id": "RULE-053",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Facilities",
+      "component_type": "status_chip",
+      "expected_text_content": "All Facilities",
+      "notes": "Status filter",
+      "section": "Section 7",
+      "page_url": "/dashboard/facilities",
+      "rule_id": "RULE-054",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Facilities",
+      "component_type": "status_chip",
+      "expected_text_content": "Due Soon",
+      "notes": "Status filter",
+      "section": "Section 7",
+      "page_url": "/dashboard/facilities",
+      "rule_id": "RULE-055",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Facilities",
+      "component_type": "status_chip",
+      "expected_text_content": "Upcoming",
+      "notes": "Status filter",
+      "section": "Section 7",
+      "page_url": "/dashboard/facilities",
+      "rule_id": "RULE-056",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Facilities",
+      "component_type": "status_chip",
+      "expected_text_content": "Scheduled",
+      "notes": "Status filter",
+      "section": "Section 7",
+      "page_url": "/dashboard/facilities",
+      "rule_id": "RULE-057",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Facilities",
+      "component_type": "status_chip",
+      "expected_text_content": "Overdue",
+      "notes": "Status filter",
+      "section": "Section 7",
+      "page_url": "/dashboard/facilities",
+      "rule_id": "RULE-058",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Facilities",
+      "component_type": "status_chip",
+      "expected_text_content": "No Status",
+      "notes": "Status filter",
+      "section": "Section 7",
+      "page_url": "/dashboard/facilities",
+      "rule_id": "RULE-059",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Facilities",
+      "component_type": "table_column",
+      "expected_text_content": "Name",
+      "notes": "Facilities table column",
+      "section": "Section 7",
+      "page_url": "/dashboard/facilities",
+      "rule_id": "RULE-060",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Facilities",
+      "component_type": "table_column",
+      "expected_text_content": "Type",
+      "notes": "Facilities table column",
+      "section": "Section 7",
+      "page_url": "/dashboard/facilities",
+      "rule_id": "RULE-061",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Facilities",
+      "component_type": "table_column",
+      "expected_text_content": "License Number",
+      "notes": "Facilities table column",
+      "section": "Section 7",
+      "page_url": "/dashboard/facilities",
+      "rule_id": "RULE-062",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Facilities",
+      "component_type": "table_column",
+      "expected_text_content": "License Exp Date",
+      "notes": "Facilities table column",
+      "section": "Section 7",
+      "page_url": "/dashboard/facilities",
+      "rule_id": "RULE-063",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Facilities",
+      "component_type": "table_column",
+      "expected_text_content": "Status",
+      "notes": "Facilities table column",
+      "section": "Section 7",
+      "page_url": "/dashboard/facilities",
+      "rule_id": "RULE-064",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Facilities",
+      "component_type": "page_subheading",
+      "expected_text_content": "Facilities Status Overview",
+      "notes": "Facilities status overview heading",
+      "section": "Section 7",
+      "page_url": "/dashboard/facilities",
+      "rule_id": "RULE-065",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Action Items",
+      "component_type": "table_column",
+      "expected_text_content": "ID",
+      "notes": "column header in the items table",
+      "section": "Section 8",
+      "page_url": "/dashboard/action-items",
+      "rule_id": "RULE-066",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Action Items",
+      "component_type": "table_column",
+      "expected_text_content": "Name",
+      "notes": "column header in the items table",
+      "section": "Section 8",
+      "page_url": "/dashboard/action-items",
+      "rule_id": "RULE-067",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Action Items",
+      "component_type": "table_column",
+      "expected_text_content": "Status",
+      "notes": "column header in the items table",
+      "section": "Section 8",
+      "page_url": "/dashboard/action-items",
+      "rule_id": "RULE-068",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Action Items",
+      "component_type": "table_column",
+      "expected_text_content": "Priority",
+      "notes": "column header in the items table",
+      "section": "Section 8",
+      "page_url": "/dashboard/action-items",
+      "rule_id": "RULE-069",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Action Items",
+      "component_type": "table_column",
+      "expected_text_content": "Due Date",
+      "notes": "column header in the items table",
+      "section": "Section 8",
+      "page_url": "/dashboard/action-items",
+      "rule_id": "RULE-070",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Action Items",
+      "component_type": "status_chip",
+      "expected_text_content": "Done",
+      "notes": "status value",
+      "section": "Section 8",
+      "page_url": "/dashboard/action-items",
+      "rule_id": "RULE-071",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Action Items",
+      "component_type": "status_chip",
+      "expected_text_content": "In Process",
+      "notes": "status value",
+      "section": "Section 8",
+      "page_url": "/dashboard/action-items",
+      "rule_id": "RULE-072",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Action Items",
+      "component_type": "toggle_label",
+      "expected_text_content": "High",
+      "notes": "priority value",
+      "section": "Section 8",
+      "page_url": "/dashboard/action-items",
+      "rule_id": "RULE-073",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Action Items",
+      "component_type": "toggle_label",
+      "expected_text_content": "Medium",
+      "notes": "priority value",
+      "section": "Section 8",
+      "page_url": "/dashboard/action-items",
+      "rule_id": "RULE-074",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Action Items",
+      "component_type": "toggle_label",
+      "expected_text_content": "Low",
+      "notes": "priority value",
+      "section": "Section 8",
+      "page_url": "/dashboard/action-items",
+      "rule_id": "RULE-075",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Announcements",
+      "component_type": "page_heading",
+      "expected_text_content": "Stay up to date with important system and program updates.",
+      "notes": "Page description",
+      "section": "Section 10",
+      "page_url": "/dashboard/announcements",
+      "rule_id": "RULE-076",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Announcements",
+      "component_type": "status_chip",
+      "expected_text_content": "Active",
+      "notes": "Status badge option 1",
+      "section": "Section 10",
+      "page_url": "/dashboard/announcements",
+      "rule_id": "RULE-077",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Announcements",
+      "component_type": "status_chip",
+      "expected_text_content": "Upcoming",
+      "notes": "Status badge option 2",
+      "section": "Section 10",
+      "page_url": "/dashboard/announcements",
+      "rule_id": "RULE-078",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Announcements",
+      "component_type": "status_chip",
+      "expected_text_content": "Expired",
+      "notes": "Status badge option 3",
+      "section": "Section 10",
+      "page_url": "/dashboard/announcements",
+      "rule_id": "RULE-079",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Announcements",
+      "component_type": "status_chip",
+      "expected_text_content": "High",
+      "notes": "Priority badge option 1",
+      "section": "Section 10",
+      "page_url": "/dashboard/announcements",
+      "rule_id": "RULE-080",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Announcements",
+      "component_type": "status_chip",
+      "expected_text_content": "Medium",
+      "notes": "Priority badge option 2",
+      "section": "Section 10",
+      "page_url": "/dashboard/announcements",
+      "rule_id": "RULE-081",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Announcements",
+      "component_type": "status_chip",
+      "expected_text_content": "Low",
+      "notes": "Priority badge option 3",
+      "section": "Section 10",
+      "page_url": "/dashboard/announcements",
+      "rule_id": "RULE-082",
+      "extracted_at": "2026-06-23T10:40:21.059525"
+    },
+    {
+      "section_title": "Announcements",
+      "component_type": "search_placeholder",
+      "expected_text_content": "",
+      "notes": "Search box",
+      "section": "Section 10",
+      "page_url": "/dashboard/announcements",
+      "rule_id": "RULE-083",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Support — FAQs, Tickets & Contact",
+      "component_type": "page_heading",
+      "expected_text_content": "Support — FAQs, Tickets & Contact",
+      "notes": "Section title",
+      "section": "Section 11 FAQs",
+      "page_url": "/dashboard/faqs",
+      "rule_id": "RULE-084",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Support — FAQs, Tickets & Contact",
+      "component_type": "nav_item",
+      "expected_text_content": "FAQs",
+      "notes": "Sidebar navigation item",
+      "section": "Section 11 FAQs",
+      "page_url": "/dashboard/faqs",
+      "rule_id": "RULE-085",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Tickets",
+      "component_type": "button",
+      "expected_text_content": "View Details",
+      "notes": "Button to open a ticket",
+      "section": "Section 11 Tickets",
+      "page_url": "/dashboard/tickets",
+      "rule_id": "RULE-086",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Tickets",
+      "component_type": "button",
+      "expected_text_content": "+ New Ticket",
+      "notes": "Button to create a new ticket",
+      "section": "Section 11 Tickets",
+      "page_url": "/dashboard/tickets",
+      "rule_id": "RULE-087",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Create New Support Ticket",
+      "component_type": "page_heading",
+      "expected_text_content": "Create New Support Ticket",
+      "notes": "Panel title",
+      "section": "Section 11 Tickets",
+      "page_url": "/dashboard/tickets#new-ticket-panel",
+      "rule_id": "RULE-088",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Create New Support Ticket",
+      "component_type": "input_placeholder",
+      "expected_text_content": "Title",
+      "notes": "Input field label | Manually verified by user against live site screenshot on 2026-06-21: heading, Title field, and Create Ticket button all present and correct. Previously flagged only because the automated scraper did not click '+ New Ticket' to open this panel.",
+      "section": "Section 11 Tickets",
+      "page_url": "/dashboard/tickets#new-ticket-panel",
+      "rule_id": "RULE-089",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Create New Support Ticket",
+      "component_type": "input_placeholder",
+      "expected_text_content": "Related Application",
+      "notes": "Dropdown label | Manually verified by user against live site screenshot on 2026-06-21: heading, Title field, and Create Ticket button all present and correct. Previously flagged only because the automated scraper did not click '+ New Ticket' to open this panel. | Manually verified by user against live site screenshot on 2026-06-21: heading, Title field, and Create Ticket button all present and correct. Previously flagged only because the automated scraper did not click '+ New Ticket' to open this panel.",
+      "section": "Section 11 Tickets",
+      "page_url": "/dashboard/tickets#new-ticket-panel",
+      "rule_id": "RULE-090",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Create New Support Ticket",
+      "component_type": "input_placeholder",
+      "expected_text_content": "Category",
+      "notes": "Dropdown label | Manually verified by user against live site screenshot on 2026-06-21: heading, Title field, and Create Ticket button all present and correct. Previously flagged only because the automated scraper did not click '+ New Ticket' to open this panel. | Manually verified by user against live site screenshot on 2026-06-21: heading, Title field, and Create Ticket button all present and correct. Previously flagged only because the automated scraper did not click '+ New Ticket' to open this panel.",
+      "section": "Section 11 Tickets",
+      "page_url": "/dashboard/tickets#new-ticket-panel",
+      "rule_id": "RULE-091",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Create New Support Ticket",
+      "component_type": "input_placeholder",
+      "expected_text_content": "Sub Category",
+      "notes": "Dropdown label | Manually verified by user against live site screenshot on 2026-06-21: heading, Title field, and Create Ticket button all present and correct. Previously flagged only because the automated scraper did not click '+ New Ticket' to open this panel.",
+      "section": "Section 11 Tickets",
+      "page_url": "/dashboard/tickets#new-ticket-panel",
+      "rule_id": "RULE-092",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Create New Support Ticket",
+      "component_type": "input_placeholder",
+      "expected_text_content": "Description",
+      "notes": "Input field label",
+      "section": "Section 11 Tickets",
+      "page_url": "/dashboard/tickets#new-ticket-panel",
+      "rule_id": "RULE-093",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Create New Support Ticket",
+      "component_type": "button",
+      "expected_text_content": "Create Ticket",
+      "notes": "Button to submit a new ticket",
+      "section": "Section 11 Tickets",
+      "page_url": "/dashboard/tickets#new-ticket-panel",
+      "rule_id": "RULE-094",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Contact",
+      "component_type": "page_heading",
+      "expected_text_content": "Get in touch with our support team",
+      "notes": "Page title",
+      "section": "Section 11 Tickets",
+      "page_url": "/dashboard/contact",
+      "rule_id": "RULE-095",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Contact",
+      "component_type": "contact_info",
+      "expected_text_content": "support@waiver-pro.org",
+      "notes": "Email address",
+      "section": "Section 11 Contact",
+      "page_url": "/dashboard/contact",
+      "rule_id": "RULE-096",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Contact",
+      "component_type": "contact_info",
+      "expected_text_content": "+1 (555) 123-4567",
+      "notes": "Phone number",
+      "section": "Section 11 Contact",
+      "page_url": "/dashboard/contact",
+      "rule_id": "RULE-097",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Contact",
+      "component_type": "contact_info",
+      "expected_text_content": "123 Healthcare Plaza, Suite 400, New York, NY 10001",
+      "notes": "Address",
+      "section": "Section 11 Contact",
+      "page_url": "/dashboard/contact",
+      "rule_id": "RULE-098",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Contact",
+      "component_type": "contact_info",
+      "expected_text_content": "Monday – Friday, 9:00 AM – 6:00 PM EST",
+      "notes": "Business hours",
+      "section": "Section 11 Contact",
+      "page_url": "/dashboard/contact",
+      "rule_id": "RULE-099",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Contact",
+      "component_type": "contact_info",
+      "expected_text_content": "24 hours",
+      "notes": "Response time during business days",
+      "section": "Section 11 Contact",
+      "page_url": "/dashboard/contact",
+      "rule_id": "RULE-100",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Settings",
+      "component_type": "page_heading",
+      "expected_text_content": "Manage your account and preferences",
+      "notes": "Settings page heading",
+      "section": "Section 12",
+      "page_url": "/dashboard/settings",
+      "rule_id": "RULE-101",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Settings",
+      "component_type": "card_heading",
+      "expected_text_content": "Organisation",
+      "notes": "Organisation card heading",
+      "section": "Section 12",
+      "page_url": "/dashboard/settings",
+      "rule_id": "RULE-102",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Settings",
+      "component_type": "card_heading",
+      "expected_text_content": "Profile Information",
+      "notes": "Profile Information card heading",
+      "section": "Section 12",
+      "page_url": "/dashboard/settings",
+      "rule_id": "RULE-103",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Settings",
+      "component_type": "button",
+      "expected_text_content": "Save Changes",
+      "notes": "Button to update profile information",
+      "section": "Section 12",
+      "page_url": "/dashboard/settings",
+      "rule_id": "RULE-104",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Settings",
+      "component_type": "card_heading",
+      "expected_text_content": "Notifications",
+      "notes": "Notifications card heading",
+      "section": "Section 12",
+      "page_url": "/dashboard/settings",
+      "rule_id": "RULE-105",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Settings",
+      "component_type": "toggle_label",
+      "expected_text_content": "Email Notifications",
+      "notes": "Toggle label for email notifications",
+      "section": "Section 12",
+      "page_url": "/dashboard/settings",
+      "rule_id": "RULE-106",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Settings",
+      "component_type": "toggle_label",
+      "expected_text_content": "Status Updates",
+      "notes": "Toggle label for status updates",
+      "section": "Section 12",
+      "page_url": "/dashboard/settings",
+      "rule_id": "RULE-107",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Settings",
+      "component_type": "toggle_label",
+      "expected_text_content": "Action Items",
+      "notes": "Toggle label for action items",
+      "section": "Section 12",
+      "page_url": "/dashboard/settings",
+      "rule_id": "RULE-108",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Settings",
+      "component_type": "card_heading",
+      "expected_text_content": "Security",
+      "notes": "Security card heading",
+      "section": "Section 12",
+      "page_url": "/dashboard/settings",
+      "rule_id": "RULE-109",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Settings",
+      "component_type": "button",
+      "expected_text_content": "Change Password",
+      "notes": "Button to change password",
+      "section": "Section 12",
+      "page_url": "/dashboard/settings",
+      "rule_id": "RULE-110",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Settings",
+      "component_type": "card_heading",
+      "expected_text_content": "Features",
+      "notes": "Features card heading",
+      "section": "Section 12",
+      "page_url": "/dashboard/settings",
+      "rule_id": "RULE-111",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Settings",
+      "component_type": "toggle_label",
+      "expected_text_content": "Facilities Status Tracking",
+      "notes": "Toggle label for facilities status tracking",
+      "section": "Section 12",
+      "page_url": "/dashboard/settings",
+      "rule_id": "RULE-112",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Settings",
+      "component_type": "toggle_label",
+      "expected_text_content": "FAQ Assistant Chatbot",
+      "notes": "Toggle label for FAQ assistant chatbot",
+      "section": "Section 12",
+      "page_url": "/dashboard/settings",
+      "rule_id": "RULE-113",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Legal — Privacy & Terms",
+      "component_type": "page_heading",
+      "expected_text_content": "Privacy Policy",
+      "notes": "heading on the Privacy Policy page",
+      "section": "Section 13 Privacy",
+      "page_url": "/privacy",
+      "rule_id": "RULE-114",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Terms of Service",
+      "component_type": "page_subheading",
+      "expected_text_content": "Last updated: December 2025",
+      "notes": "date format may vary",
+      "section": "Section 13 Terms",
+      "page_url": "/terms",
+      "rule_id": "RULE-115",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    },
+    {
+      "section_title": "Terms of Service",
+      "component_type": "link",
+      "expected_text_content": "Back to Home",
+      "notes": "navigation link",
+      "section": "Section 13 Terms",
+      "page_url": "/terms",
+      "rule_id": "RULE-116",
+      "extracted_at": "2026-06-23T10:40:21.060534"
+    }
+  ],
+  "patched_at": "2026-06-23T15:09:01.581513",
+  "patch_notes": "Removed redundant Privacy Policy/Terms of Service footer-link rules mis-assigned to /privacy and /terms pages themselves (these describe the landing page footer, already covered under '/'). | Fixed RULE-012 (login->my-applications) and RULE-094 (tickets->contact) page_url mis-assignments. | Fixed search placeholder text (RULE-027) and removed duplicate/invalid Tickets nav label check (RULE-086, which conflated Section 11's page title with Section 4's sidebar label). | Round 3: Re-pointed RULE-090/091/092 to the new '/dashboard/tickets#new-ticket-panel' pseudo-page, now captured by script 3 via an explicit click on '+ New Ticket'. Manually verified against a live screenshot that all three match the guideline exactly. | Fixed RULE-012 (login->my-applications), RULE-089/093/094/095 (->tickets#new-ticket-panel), RULE-096 (tickets->contact) page_url mis-assignments. | Fixed search placeholder text (RULE-027) and removed duplicate/invalid Tickets nav label check (RULE-086, which conflated Section 11's page title with Section 4's sidebar label). | Round 3: Re-pointed RULE-090/091/092 to the new '/dashboard/tickets#new-ticket-panel' pseudo-page, now captured by script 3 via an explicit click on '+ New Ticket'. Manually verified against a live screenshot that all three match the guideline exactly."
+}

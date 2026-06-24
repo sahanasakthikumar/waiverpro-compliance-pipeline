@@ -1,0 +1,429 @@
+[2026-06-23 11:16:29] Loading discrepancy report for post-processing...
+[2026-06-23 11:16:29] Loading live UI data for ground-truth re-checking...
+[2026-06-23 11:16:29]   Overriding RULE-011: discrepancy_flag True -> False
+[2026-06-23 11:16:29]   Overriding RULE-022: discrepancy_flag True -> False
+[2026-06-23 11:16:29]   Overriding RULE-057: discrepancy_flag True -> False
+[2026-06-23 11:16:29] Checking for option-set groups (e.g. mutually-exclusive status values)...
+[2026-06-23 11:16:29]   Applied option-set rule to 4 additional result(s)
+[2026-06-23 11:16:29] 
+✅ Post-processing complete!
+[2026-06-23 11:16:29]    Total rules checked : 117
+[2026-06-23 11:16:29]    Discrepancies found : 7
+[2026-06-23 11:16:29]    Passed              : 110
+[2026-06-23 11:16:29]    Overrides applied   : 7
+[2026-06-23 11:16:29]    Saved to            : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\discrepancy_report.json
+[2026-06-23 14:43:59] Loading discrepancy report for post-processing...
+[2026-06-23 14:43:59] Loading live UI data for ground-truth re-checking...
+[2026-06-23 14:43:59]   Overriding RULE-011: discrepancy_flag True -> False
+[2026-06-23 14:43:59]   Overriding RULE-057: discrepancy_flag True -> False
+[2026-06-23 14:43:59] Checking for option-set groups (e.g. mutually-exclusive status values)...
+[2026-06-23 14:43:59]   Applied option-set rule to 4 additional result(s)
+[2026-06-23 14:43:59] 
+✅ Post-processing complete!
+[2026-06-23 14:43:59]    Total rules checked : 117
+[2026-06-23 14:43:59]    Discrepancies found : 7
+[2026-06-23 14:43:59]    Passed              : 110
+[2026-06-23 14:43:59]    Overrides applied   : 6
+[2026-06-23 14:43:59]    Saved to            : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\discrepancy_report.json
+[2026-06-23 15:13:00] Loading discrepancy report for post-processing...
+[2026-06-23 15:13:00] Loading live UI data for ground-truth re-checking...
+[2026-06-23 15:13:00]   Overriding RULE-011: discrepancy_flag True -> False
+[2026-06-23 15:13:00]   Overriding RULE-022: discrepancy_flag True -> False
+[2026-06-23 15:13:00]   Overriding RULE-045: discrepancy_flag True -> False
+[2026-06-23 15:13:00]   Overriding RULE-057: discrepancy_flag True -> False
+[2026-06-23 15:13:00]   Overriding RULE-093: discrepancy_flag True -> False
+[2026-06-23 15:13:00] Checking for option-set groups (e.g. mutually-exclusive status values)...
+[2026-06-23 15:13:00]   Applied option-set rule to 4 additional result(s)
+[2026-06-23 15:13:00] 
+✅ Post-processing complete!
+[2026-06-23 15:13:00]    Total rules checked : 100
+[2026-06-23 15:13:00]    Discrepancies found : 2
+[2026-06-23 15:13:00]    Passed              : 98
+[2026-06-23 15:13:00]    Overrides applied   : 9
+[2026-06-23 15:13:00]    Saved to            : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\discrepancy_report.json
+[2026-06-23 15:56:03] Loading discrepancy report for post-processing...
+[2026-06-23 15:56:03] Loading live UI data for ground-truth re-checking...
+[2026-06-23 15:56:03]   Overriding RULE-011: discrepancy_flag True -> False
+[2026-06-23 15:56:03]   Overriding RULE-022: discrepancy_flag True -> False
+[2026-06-23 15:56:03]   Overriding RULE-057: discrepancy_flag True -> False
+[2026-06-23 15:56:03]   Overriding RULE-093: discrepancy_flag True -> False
+[2026-06-23 15:56:03] Checking for option-set groups (e.g. mutually-exclusive status values)...
+[2026-06-23 15:56:03]   Applied option-set rule to 4 additional result(s)
+[2026-06-23 15:56:03] 
+✅ Post-processing complete!
+[2026-06-23 15:56:03]    Total rules checked : 116
+[2026-06-23 15:56:03]    Discrepancies found : 2
+[2026-06-23 15:56:03]    Passed              : 114
+[2026-06-23 15:56:03]    Overrides applied   : 8
+[2026-06-23 15:56:03]    Saved to            : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\discrepancy_report.json
+[2026-06-23 18:24:27] Loading discrepancy report for post-processing...
+[2026-06-23 18:24:27] Loading live UI data for ground-truth re-checking...
+[2026-06-23 18:24:27]   Overriding RULE-011: discrepancy_flag True -> False
+[2026-06-23 18:24:27]   Overriding RULE-093: discrepancy_flag True -> False
+[2026-06-23 18:24:27] Checking for option-set groups (e.g. mutually-exclusive status values)...
+[2026-06-23 18:24:27]   Applied option-set rule to 4 additional result(s)
+[2026-06-23 18:24:27] 
+✅ Post-processing complete!
+[2026-06-23 18:24:27]    Total rules checked : 116
+[2026-06-23 18:24:27]    Discrepancies found : 2
+[2026-06-23 18:24:27]    Passed              : 114
+[2026-06-23 18:24:27]    Overrides applied   : 6
+[2026-06-23 18:24:27]    Saved to            : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\discrepancy_report.json
+[2026-06-23 18:57:07] Loading discrepancy report for post-processing...
+[2026-06-23 18:57:07] Loading live UI data for ground-truth re-checking...
+[2026-06-23 18:57:07]   Overriding RULE-011: discrepancy_flag True -> False
+[2026-06-23 18:57:07]   Overriding RULE-057: discrepancy_flag True -> False
+[2026-06-23 18:57:07]   Overriding RULE-093: discrepancy_flag True -> False
+[2026-06-23 18:57:07] Checking for option-set groups (e.g. mutually-exclusive status values)...
+[2026-06-23 18:57:07]   Applied option-set rule to 4 additional result(s)
+[2026-06-23 18:57:07] 
+✅ Post-processing complete!
+[2026-06-23 18:57:07]    Total rules checked : 116
+[2026-06-23 18:57:07]    Discrepancies found : 2
+[2026-06-23 18:57:07]    Passed              : 114
+[2026-06-23 18:57:07]    Overrides applied   : 7
+[2026-06-23 18:57:07]    Saved to            : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\discrepancy_report.json
+[2026-06-23 19:53:39] ============================================================
+[2026-06-23 19:53:39] Starting post-processing run
+[2026-06-23 19:53:39] ============================================================
+[2026-06-23 19:53:39] Loading discrepancy report for post-processing...
+[2026-06-23 19:53:39] Loading live UI data for ground-truth re-checking...
+[2026-06-23 19:53:39] Processing 116 results...
+[2026-06-23 19:53:39]     [RULE E] Filled actual_text_content for RULE-004 with 'Patient Needs Waiver (PNW) Request' (from button on page)
+[2026-06-23 19:53:39]     [RULE E] Filled actual_text_content for RULE-084 with 'FAQs' (from heading on page)
+[2026-06-23 19:53:39]   Overriding RULE-084: discrepancy_flag True -> False
+[2026-06-23 19:53:39] Checking for option-set groups (e.g. mutually-exclusive status values)...
+[2026-06-23 19:53:39] 
+✅ Post-processing complete!
+[2026-06-23 19:53:39]    Total rules checked : 116
+[2026-06-23 19:53:39]    Discrepancies found : 1
+[2026-06-23 19:53:39]    Passed              : 115
+[2026-06-23 19:53:39]    Overrides applied   : 1
+[2026-06-23 19:53:39]    Saved to            : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\discrepancy_report.json
+[2026-06-23 22:33:33] ============================================================
+[2026-06-23 22:33:33] Starting post-processing run
+[2026-06-23 22:33:33] ============================================================
+[2026-06-23 22:33:33] Loading discrepancy report for post-processing...
+[2026-06-23 22:33:33] Loading live UI data for ground-truth re-checking...
+[2026-06-23 22:33:33] Processing 116 results...
+[2026-06-23 22:33:33]     [RULE E] Filled actual_text_content for RULE-004 with 'Patient Needs Waiver (PNW) Request' (from button on page)
+[2026-06-23 22:33:33]   Actual text corrected for RULE-004 (flag unchanged at True)
+[2026-06-23 22:33:33]   Overriding RULE-011: discrepancy_flag True -> False
+[2026-06-23 22:33:33]     [RULE E] Filled actual_text_content for RULE-077 with 'Announcements' (from heading on page)
+[2026-06-23 22:33:33]   Actual text corrected for RULE-077 (flag unchanged at True)
+[2026-06-23 22:33:33]     [RULE E] Filled actual_text_content for RULE-078 with 'Announcements' (from heading on page)
+[2026-06-23 22:33:33]   Actual text corrected for RULE-078 (flag unchanged at True)
+[2026-06-23 22:33:33]     [RULE E] Filled actual_text_content for RULE-084 with 'FAQs' (from heading on page)
+[2026-06-23 22:33:33]   Overriding RULE-084: discrepancy_flag True -> False
+[2026-06-23 22:33:33]   Overriding RULE-087: discrepancy_flag True -> False
+[2026-06-23 22:33:33]     [RULE F] Hallucinated actual_text detected for RULE-100: 'We typically respond to all inquiries within 24 hours during business days.' not found on page. Re-deriving.
+[2026-06-23 22:33:33]     [RULE F] Re-derived actual_text_content: 'We typically respond to all inquiries within 24 hours during business days. For urgent matters, please call our support line.'
+[2026-06-23 22:33:33]   Actual text corrected for RULE-100 (flag unchanged at False)
+[2026-06-23 22:33:33] Checking for option-set groups (e.g. mutually-exclusive status values)...
+[2026-06-23 22:33:33]   Applied option-set rule to 2 additional result(s)
+[2026-06-23 22:33:33] 
+✅ Post-processing complete!
+[2026-06-23 22:33:33]    Total rules checked : 116
+[2026-06-23 22:33:33]    Discrepancies found : 4
+[2026-06-23 22:33:33]    Passed              : 112
+[2026-06-23 22:33:33]    Overrides applied   : 5
+[2026-06-23 22:33:33]    Saved to            : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\discrepancy_report.json
+[2026-06-23 23:16:39] ============================================================
+[2026-06-23 23:16:39] Starting post-processing run
+[2026-06-23 23:16:39] ============================================================
+[2026-06-23 23:16:39] Loading discrepancy report for post-processing...
+[2026-06-23 23:16:39] Loading live UI data for ground-truth re-checking...
+[2026-06-23 23:16:39] Processing 116 results...
+[2026-06-23 23:16:39] Checking for option-set groups (e.g. mutually-exclusive status values)...
+[2026-06-23 23:16:39] 
+✅ Post-processing complete!
+[2026-06-23 23:16:39]    Total rules checked : 116
+[2026-06-23 23:16:39]    Discrepancies found : 4
+[2026-06-23 23:16:39]    Passed              : 112
+[2026-06-23 23:16:39]    Overrides applied   : 0
+[2026-06-23 23:16:39]    Saved to            : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\discrepancy_report.json
+[2026-06-24 00:15:16] ============================================================
+[2026-06-24 00:15:16] Starting post-processing run
+[2026-06-24 00:15:16] ============================================================
+[2026-06-24 00:15:16] Loading discrepancy report for post-processing...
+[2026-06-24 00:15:16] Loading live UI data for ground-truth re-checking...
+[2026-06-24 00:15:16] Processing 116 results...
+[2026-06-24 00:15:16]     [RULE E] Filled actual_text_content for RULE-004 with 'Patient Needs Waiver (PNW) Request' (from button on page, score=2)
+[2026-06-24 00:15:16]     [RULE E] Filled actual_text_content for RULE-077 with 'Announcements' (from heading on page, score=0)
+[2026-06-24 00:15:16]     [RULE E] Filled actual_text_content for RULE-078 with 'Announcements' (from heading on page, score=0)
+[2026-06-24 00:15:16]     [RULE E] Filled actual_text_content for RULE-084 with 'How do I submit a new waiver application?' (from heading on page, score=0)
+[2026-06-24 00:15:16]   Actual text corrected for RULE-084 (flag unchanged at True)
+[2026-06-24 00:15:16]   Overriding RULE-099: discrepancy_flag True -> False
+[2026-06-24 00:15:16]     [RULE F] Hallucinated actual_text detected for RULE-100: 'We typically respond to all inquiries within 24 hours during business days.' not found on page. Re-deriving.
+[2026-06-24 00:15:16]     [RULE F] Re-derived actual_text_content: 'We typically respond to all inquiries within 24 hours during business days. For urgent matters, please call our support line.'
+[2026-06-24 00:15:16] Checking for option-set groups (e.g. mutually-exclusive status values)...
+[2026-06-24 00:15:16]   Applied option-set rule to 2 additional result(s)
+[2026-06-24 00:15:16] 
+✅ Post-processing complete!
+[2026-06-24 00:15:16]    Total rules checked : 116
+[2026-06-24 00:15:16]    Discrepancies found : 6
+[2026-06-24 00:15:16]    Passed              : 110
+[2026-06-24 00:15:16]    Overrides applied   : 3
+[2026-06-24 00:15:16]    Saved to            : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\discrepancy_report.json
+[2026-06-24 00:16:46] ============================================================
+[2026-06-24 00:16:46] Starting post-processing run
+[2026-06-24 00:16:46] ============================================================
+[2026-06-24 00:16:46] Loading discrepancy report for post-processing...
+[2026-06-24 00:16:46] Loading live UI data for ground-truth re-checking...
+[2026-06-24 00:16:46] Processing 116 results...
+[2026-06-24 00:16:46]   Overriding RULE-011: discrepancy_flag True -> False
+[2026-06-24 00:16:46]   Overriding RULE-087: discrepancy_flag True -> False
+[2026-06-24 00:16:46] Checking for option-set groups (e.g. mutually-exclusive status values)...
+[2026-06-24 00:16:46] 
+✅ Post-processing complete!
+[2026-06-24 00:16:46]    Total rules checked : 116
+[2026-06-24 00:16:46]    Discrepancies found : 4
+[2026-06-24 00:16:46]    Passed              : 112
+[2026-06-24 00:16:46]    Overrides applied   : 2
+[2026-06-24 00:16:46]    Saved to            : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\discrepancy_report.json
+[2026-06-24 00:22:23] ============================================================
+[2026-06-24 00:22:23] Starting post-processing run
+[2026-06-24 00:22:23] ============================================================
+[2026-06-24 00:22:23] Loading discrepancy report for post-processing...
+[2026-06-24 00:22:23] Loading live UI data for ground-truth re-checking...
+[2026-06-24 00:22:23] Processing 116 results...
+[2026-06-24 00:22:23]     [RULE E] Filled actual_text_content for RULE-004 with 'Patient Needs Waiver (PNW) Request' (from button on page, score=2)
+[2026-06-24 00:22:23]     [RULE E] Filled actual_text_content for RULE-077 with 'Announcements' (from heading on page, score=0)
+[2026-06-24 00:22:23]     [RULE E] Filled actual_text_content for RULE-078 with 'Announcements' (from heading on page, score=0)
+[2026-06-24 00:22:23]     [RULE E] Filled actual_text_content for RULE-084 with 'How do I submit a new waiver application?' (from heading on page, score=0)
+[2026-06-24 00:22:23] Checking for option-set groups (e.g. mutually-exclusive status values)...
+[2026-06-24 00:22:23]   Applied option-set rule to 2 additional result(s)
+[2026-06-24 00:22:23] 
+✅ Post-processing complete!
+[2026-06-24 00:22:23]    Total rules checked : 116
+[2026-06-24 00:22:23]    Discrepancies found : 7
+[2026-06-24 00:22:23]    Passed              : 109
+[2026-06-24 00:22:23]    Overrides applied   : 2
+[2026-06-24 00:22:23]    Saved to            : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\4_reports\discrepancy_report.json
+[2026-06-24 00:33:53] ============================================================
+[2026-06-24 00:33:53] Starting post-processing run
+[2026-06-24 00:33:53] ============================================================
+[2026-06-24 00:33:53] Processing 116 results...
+[2026-06-24 00:33:53]     [RULE E] Filled actual for RULE-004 with 'Patient Needs Waiver (PNW) Request' (score=2)
+[2026-06-24 00:33:53]   Overriding RULE-011: True -> False
+[2026-06-24 00:33:53]     [RULE E] Filled actual for RULE-077 with 'Announcements' (score=0)
+[2026-06-24 00:33:53]     [RULE E] Filled actual for RULE-078 with 'Announcements' (score=0)
+[2026-06-24 00:33:53]     [RULE E] Filled actual for RULE-084 with 'How do I submit a new waiver application?' (score=0)
+[2026-06-24 00:33:53]   Overriding RULE-087: True -> False
+[2026-06-24 00:33:53]   Overriding RULE-099: True -> False
+[2026-06-24 00:33:53]   Option-set rule applied to 2 result(s)
+[2026-06-24 00:33:53] 
+✅ Done! Discrepancies: 4 / 116. Overrides: 5
+[2026-06-24 00:49:23] ============================================================
+[2026-06-24 00:49:23] Starting post-processing run
+[2026-06-24 00:49:23] ============================================================
+[2026-06-24 00:49:23] Processing 116 results...
+[2026-06-24 00:49:23]     [RULE E] Filled actual for RULE-004 with 'Patient Needs Waiver (PNW) Request' (score=-1)
+[2026-06-24 00:49:23]     [RULE E] Filled actual for RULE-077 with 'Announcements' (score=-3)
+[2026-06-24 00:49:23]     [RULE E] Filled actual for RULE-078 with 'Announcements' (score=-3)
+[2026-06-24 00:49:23]     [RULE E] Filled actual for RULE-084 with 'How do I contact support?' (score=0)
+[2026-06-24 00:49:23]   Actual text corrected for RULE-084 (flag=True)
+[2026-06-24 00:49:23]   Option-set rule applied to 2 result(s)
+[2026-06-24 00:49:23] 
+✅ Done! Discrepancies: 7 / 116. Overrides: 2
+[2026-06-24 00:54:09] ============================================================
+[2026-06-24 00:54:09] Starting post-processing run
+[2026-06-24 00:54:09] ============================================================
+[2026-06-24 00:54:09] Processing 116 results...
+[2026-06-24 00:54:09]     [RULE E] Filled actual for RULE-004 with 'Getting Started' (score=2)
+[2026-06-24 00:54:09]   Actual text corrected for RULE-004 (flag=True)
+[2026-06-24 00:54:09]   Overriding RULE-011: True -> False
+[2026-06-24 00:54:09]     [RULE E] Filled actual for RULE-077 with 'Announcements' (score=-3)
+[2026-06-24 00:54:09]     [RULE E] Filled actual for RULE-078 with 'Announcements' (score=-3)
+[2026-06-24 00:54:09]     [RULE E] Filled actual for RULE-084 with 'How do I contact support?' (score=0)
+[2026-06-24 00:54:09]   Overriding RULE-087: True -> False
+[2026-06-24 00:54:09]   Overriding RULE-099: True -> False
+[2026-06-24 00:54:09]   Option-set rule applied to 2 result(s)
+[2026-06-24 00:54:09] 
+✅ Done! Discrepancies: 4 / 116. Overrides: 5
+[2026-06-24 00:56:30] ============================================================
+[2026-06-24 00:56:30] Starting post-processing run
+[2026-06-24 00:56:30] ============================================================
+[2026-06-24 00:56:30] Processing 116 results...
+[2026-06-24 00:56:30]     [RULE E] Filled actual for RULE-004 with 'Getting Started' (score=2)
+[2026-06-24 00:56:30]     [RULE E] Filled actual for RULE-077 with 'Announcements' (score=-3)
+[2026-06-24 00:56:30]     [RULE E] Filled actual for RULE-078 with 'Announcements' (score=-3)
+[2026-06-24 00:56:30]     [RULE E] Filled actual for RULE-084 with 'How do I contact support?' (score=0)
+[2026-06-24 00:56:30]   Option-set rule applied to 2 result(s)
+[2026-06-24 00:56:30] 
+✅ Done! Discrepancies: 7 / 116. Overrides: 2
+[2026-06-24 00:57:01] ============================================================
+[2026-06-24 00:57:01] Starting post-processing run
+[2026-06-24 00:57:01] ============================================================
+[2026-06-24 00:57:01] Processing 116 results...
+[2026-06-24 00:57:01]     [RULE E] Filled actual for RULE-004 with 'Getting Started' (score=2)
+[2026-06-24 00:57:01]   Overriding RULE-011: True -> False
+[2026-06-24 00:57:01]     [RULE E] Filled actual for RULE-077 with 'Announcements' (score=-3)
+[2026-06-24 00:57:01]     [RULE E] Filled actual for RULE-078 with 'Announcements' (score=-3)
+[2026-06-24 00:57:01]     [RULE E] Filled actual for RULE-084 with 'How do I contact support?' (score=0)
+[2026-06-24 00:57:01]   Overriding RULE-087: True -> False
+[2026-06-24 00:57:01]   Overriding RULE-099: True -> False
+[2026-06-24 00:57:01]   Option-set rule applied to 2 result(s)
+[2026-06-24 00:57:01] 
+✅ Done! Discrepancies: 4 / 116. Overrides: 5
+[2026-06-24 00:59:55] ============================================================
+[2026-06-24 00:59:55] Starting post-processing run
+[2026-06-24 00:59:55] ============================================================
+[2026-06-24 00:59:55] Processing 116 results...
+[2026-06-24 00:59:55]     [RULE E] Filled actual for RULE-004 with 'Getting Started' (score=2)
+[2026-06-24 00:59:55]     [RULE E] Filled actual for RULE-077 with '12' (score=-3)
+[2026-06-24 00:59:55]   Actual text corrected for RULE-077 (flag=True)
+[2026-06-24 00:59:55]     [RULE E] Filled actual for RULE-078 with '12' (score=-3)
+[2026-06-24 00:59:55]   Actual text corrected for RULE-078 (flag=True)
+[2026-06-24 00:59:55]     [RULE E] Filled actual for RULE-084 with 'Tickets' (score=0)
+[2026-06-24 00:59:55]   Overriding RULE-084: True -> False
+[2026-06-24 00:59:55]   Option-set rule applied to 2 result(s)
+[2026-06-24 00:59:55] 
+✅ Done! Discrepancies: 6 / 116. Overrides: 3
+[2026-06-24 01:03:33] ============================================================
+[2026-06-24 01:03:33] Starting post-processing run
+[2026-06-24 01:03:33] ============================================================
+[2026-06-24 01:03:33] Processing 116 results...
+[2026-06-24 01:03:33]     [RULE E] Filled actual for RULE-004 with 'Getting Started' (score=2)
+[2026-06-24 01:03:33]   Overriding RULE-011: True -> False
+[2026-06-24 01:03:33]     [RULE E] Filled actual for RULE-077 with '12' (score=-3)
+[2026-06-24 01:03:33]     [RULE E] Filled actual for RULE-078 with '12' (score=-3)
+[2026-06-24 01:03:33]     [RULE E] Filled actual for RULE-084 with 'Tickets' (score=0)
+[2026-06-24 01:03:33]   Overriding RULE-087: True -> False
+[2026-06-24 01:03:33]   Overriding RULE-099: True -> False
+[2026-06-24 01:03:33]   Option-set rule applied to 2 result(s)
+[2026-06-24 01:03:33] 
+✅ Done! Discrepancies: 4 / 116. Overrides: 5
+[2026-06-24 01:07:36] ============================================================
+[2026-06-24 01:07:36] Starting post-processing run
+[2026-06-24 01:07:36] ============================================================
+[2026-06-24 01:07:36] Processing 116 results...
+[2026-06-24 01:07:36]     [RULE E] Filled actual for RULE-004 with 'Patient Needs Waiver (PNW) Request' (score=2)
+[2026-06-24 01:07:36]   Actual text corrected for RULE-004 (flag=True)
+[2026-06-24 01:07:36]     [RULE E] Filled actual for RULE-077 with 'Announcements' (score=0)
+[2026-06-24 01:07:36]   Actual text corrected for RULE-077 (flag=True)
+[2026-06-24 01:07:36]     [RULE E] Filled actual for RULE-078 with 'Announcements' (score=0)
+[2026-06-24 01:07:36]   Actual text corrected for RULE-078 (flag=True)
+[2026-06-24 01:07:36]   Overriding RULE-084: True -> False
+[2026-06-24 01:07:36]   Overriding RULE-096: True -> False
+[2026-06-24 01:07:36]   Option-set rule applied to 2 result(s)
+[2026-06-24 01:07:36] 
+✅ Done! Discrepancies: 5 / 116. Overrides: 4
+[2026-06-24 01:08:55] ============================================================
+[2026-06-24 01:08:55] Starting post-processing run
+[2026-06-24 01:08:55] ============================================================
+[2026-06-24 01:08:55] Processing 116 results...
+[2026-06-24 01:08:55]     [RULE E] Filled actual for RULE-004 with 'Patient Needs Waiver (PNW) Request' (score=2)
+[2026-06-24 01:08:55]   Overriding RULE-011: True -> False
+[2026-06-24 01:08:55]     [RULE E] Filled actual for RULE-077 with 'Announcements' (score=0)
+[2026-06-24 01:08:55]     [RULE E] Filled actual for RULE-078 with 'Announcements' (score=0)
+[2026-06-24 01:08:55]     [RULE E] Filled actual for RULE-084 with 'How do I submit a new waiver application?' (score=0)
+[2026-06-24 01:08:55]   Actual text corrected for RULE-084 (flag=True)
+[2026-06-24 01:08:55]   Overriding RULE-087: True -> False
+[2026-06-24 01:08:55]   Overriding RULE-099: True -> False
+[2026-06-24 01:08:55]   Option-set rule applied to 2 result(s)
+[2026-06-24 01:08:55] 
+✅ Done! Discrepancies: 4 / 116. Overrides: 5
+[2026-06-24 01:09:14] ============================================================
+[2026-06-24 01:09:14] Starting post-processing run
+[2026-06-24 01:09:14] ============================================================
+[2026-06-24 01:09:14] Processing 116 results...
+[2026-06-24 01:09:14]     [RULE E] Filled actual for RULE-004 with 'Getting Started' (score=2)
+[2026-06-24 01:09:14]   Actual text corrected for RULE-004 (flag=True)
+[2026-06-24 01:09:14]     [RULE E] Filled actual for RULE-077 with 'Announcements' (score=-3)
+[2026-06-24 01:09:14]     [RULE E] Filled actual for RULE-078 with 'Announcements' (score=-3)
+[2026-06-24 01:09:14]     [RULE E] Filled actual for RULE-084 with 'How do I contact support?' (score=0)
+[2026-06-24 01:09:14]   Actual text corrected for RULE-084 (flag=True)
+[2026-06-24 01:09:14]   Option-set rule applied to 2 result(s)
+[2026-06-24 01:09:14] 
+✅ Done! Discrepancies: 7 / 116. Overrides: 2
+[2026-06-24 01:11:09] ============================================================
+[2026-06-24 01:11:09] Starting post-processing run
+[2026-06-24 01:11:09] ============================================================
+[2026-06-24 01:11:09] Processing 116 results...
+[2026-06-24 01:11:09]     [RULE E] Filled actual for RULE-004 with 'Getting Started' (score=2)
+[2026-06-24 01:11:09]   Overriding RULE-011: True -> False
+[2026-06-24 01:11:09]     [RULE E] Filled actual for RULE-077 with '12' (score=-3)
+[2026-06-24 01:11:09]   Actual text corrected for RULE-077 (flag=True)
+[2026-06-24 01:11:09]     [RULE E] Filled actual for RULE-078 with '12' (score=-3)
+[2026-06-24 01:11:09]   Actual text corrected for RULE-078 (flag=True)
+[2026-06-24 01:11:09]     [RULE E] Filled actual for RULE-084 with 'Tickets' (score=0)
+[2026-06-24 01:11:09]   Actual text corrected for RULE-084 (flag=True)
+[2026-06-24 01:11:09]   Overriding RULE-087: True -> False
+[2026-06-24 01:11:09]   Overriding RULE-099: True -> False
+[2026-06-24 01:11:09]   Option-set rule applied to 2 result(s)
+[2026-06-24 01:11:09] 
+✅ Done! Discrepancies: 4 / 116. Overrides: 5
+[2026-06-24 01:13:50] ============================================================
+[2026-06-24 01:13:50] Starting post-processing run
+[2026-06-24 01:13:50] ============================================================
+[2026-06-24 01:13:50] Processing 116 results...
+[2026-06-24 01:13:50]     [RULE E] Filled actual for RULE-004 with 'Getting Started' (score=2)
+[2026-06-24 01:13:50]   Overriding RULE-015: True -> False
+[2026-06-24 01:13:50]     [RULE E] Filled actual for RULE-077 with '12' (score=-3)
+[2026-06-24 01:13:50]     [RULE E] Filled actual for RULE-078 with '12' (score=-3)
+[2026-06-24 01:13:50]   Overriding RULE-084: True -> False
+[2026-06-24 01:13:50]   Option-set rule applied to 2 result(s)
+[2026-06-24 01:13:50] 
+✅ Done! Discrepancies: 5 / 116. Overrides: 4
+[2026-06-24 01:17:05] ============================================================
+[2026-06-24 01:17:05] Starting post-processing run
+[2026-06-24 01:17:05] ============================================================
+[2026-06-24 01:17:05] Processing 116 results...
+[2026-06-24 01:17:05]     [RULE E] Filled actual for RULE-004 with 'Getting Started' (score=2)
+[2026-06-24 01:17:05]   Overriding RULE-011: True -> False
+[2026-06-24 01:17:05]     [RULE E] Filled actual for RULE-077 with '12' (score=-3)
+[2026-06-24 01:17:05]     [RULE E] Filled actual for RULE-078 with '12' (score=-3)
+[2026-06-24 01:17:05]   Overriding RULE-087: True -> False
+[2026-06-24 01:17:05]   Overriding RULE-099: True -> False
+[2026-06-24 01:17:05]   Option-set rule applied to 2 result(s)
+[2026-06-24 01:17:05] 
+✅ Done! Discrepancies: 4 / 116. Overrides: 5
+[2026-06-24 01:27:16] ============================================================
+[2026-06-24 01:27:16] Starting post-processing run
+[2026-06-24 01:27:16] ============================================================
+[2026-06-24 01:27:16] Processing 116 results...
+[2026-06-24 01:27:16]     [RULE E] Filled actual for RULE-004 with 'Getting Started' (score=2)
+[2026-06-24 01:27:16]     [RULE E] Filled actual for RULE-077 with '12' (score=-3)
+[2026-06-24 01:27:16]     [RULE E] Filled actual for RULE-078 with '12' (score=-3)
+[2026-06-24 01:27:16]   Overriding RULE-084: True -> False
+[2026-06-24 01:27:16]   Option-set rule applied to 2 result(s)
+[2026-06-24 01:27:16] 
+✅ Done! Discrepancies: 6 / 116. Overrides: 3
+[2026-06-24 01:27:48] ============================================================
+[2026-06-24 01:27:48] Starting post-processing run
+[2026-06-24 01:27:48] ============================================================
+[2026-06-24 01:27:48] Processing 116 results...
+[2026-06-24 01:27:48]     [RULE E] Filled actual for RULE-004 with 'Getting Started' (score=2)
+[2026-06-24 01:27:48]   Overriding RULE-011: True -> False
+[2026-06-24 01:27:48]     [RULE E] Filled actual for RULE-077 with '12' (score=-3)
+[2026-06-24 01:27:48]     [RULE E] Filled actual for RULE-078 with '12' (score=-3)
+[2026-06-24 01:27:48]   Overriding RULE-087: True -> False
+[2026-06-24 01:27:48]   Overriding RULE-099: True -> False
+[2026-06-24 01:27:48]   Option-set rule applied to 2 result(s)
+[2026-06-24 01:27:48] 
+✅ Done! Discrepancies: 4 / 116. Overrides: 5
+[2026-06-24 01:35:53] ============================================================
+[2026-06-24 01:35:53] Starting post-processing run
+[2026-06-24 01:35:53] ============================================================
+[2026-06-24 01:35:53] Processing 116 results...
+[2026-06-24 01:35:53]     [RULE E] Filled actual for RULE-004 with 'Getting Started' (score=2)
+[2026-06-24 01:35:53]     [RULE E] Filled actual for RULE-077 with '12' (score=-3)
+[2026-06-24 01:35:53]     [RULE E] Filled actual for RULE-078 with '12' (score=-3)
+[2026-06-24 01:35:53]   Overriding RULE-084: True -> False
+[2026-06-24 01:35:53]   Option-set rule applied to 2 result(s)
+[2026-06-24 01:35:53] 
+✅ Done! Discrepancies: 6 / 115. Overrides: 3
+[2026-06-24 01:36:38] ============================================================
+[2026-06-24 01:36:38] Starting post-processing run
+[2026-06-24 01:36:38] ============================================================
+[2026-06-24 01:36:38] Processing 115 results...
+[2026-06-24 01:36:38]     [RULE E] Filled actual for RULE-004 with 'Getting Started' (score=2)
+[2026-06-24 01:36:38]   Overriding RULE-011: True -> False
+[2026-06-24 01:36:38]     [RULE E] Filled actual for RULE-077 with '12' (score=-3)
+[2026-06-24 01:36:38]     [RULE E] Filled actual for RULE-078 with '12' (score=-3)
+[2026-06-24 01:36:38]   Overriding RULE-087: True -> False
+[2026-06-24 01:36:38]   Overriding RULE-099: True -> False
+[2026-06-24 01:36:38]   Option-set rule applied to 2 result(s)
+[2026-06-24 01:36:38] 
+✅ Done! Discrepancies: 3 / 115. Overrides: 5

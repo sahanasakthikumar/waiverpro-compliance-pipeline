@@ -1,0 +1,28 @@
+[2026-06-23 11:01:28] Loading guidelines_parsed.json for URL mapping fixes...
+[2026-06-23 11:01:28]   Fixed RULE-012: page_url '/login' -> '/dashboard/my-applications'
+[2026-06-23 11:01:28]   Fixed RULE-094: page_url '/dashboard/tickets' -> '/dashboard/contact'
+[2026-06-23 11:01:28] Total rules fixed: 2
+[2026-06-23 11:01:28] ✅ Patched file saved: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\guidelines_parsed.json
+[2026-06-23 11:01:36] Loading guidelines_parsed.json for second round of fixes...
+[2026-06-23 11:01:36]   Fixed RULE-027: expected_text_content '' -> 'Search'
+[2026-06-23 11:01:36]   Removed RULE-086: 'Support Tickets' is the Section 11 page title (already checked by RULE-088), not the Section 4 sidebar nav label which is simply 'Tickets'
+[2026-06-23 11:01:36] Total rules fixed: 1
+[2026-06-23 11:01:36] Total rules removed: 1
+[2026-06-23 11:01:36] ✅ Patched file saved: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\guidelines_parsed.json
+[2026-06-23 11:01:36]    Final rule count: 117
+[2026-06-23 15:08:33] Loading guidelines_parsed.json for URL mapping fixes...
+[2026-06-23 15:08:33]   Fixed RULE-012: '/dashboard/my-applications' -> '/dashboard/my-applications'
+[2026-06-23 15:08:33]   Fixed RULE-089: '/dashboard/tickets' -> '/dashboard/tickets#new-ticket-panel'
+[2026-06-23 15:08:33]   Fixed RULE-093: '/dashboard/contact' -> '/dashboard/tickets#new-ticket-panel'
+[2026-06-23 15:08:33]   Fixed RULE-094: '/dashboard/tickets' -> '/dashboard/tickets#new-ticket-panel'
+[2026-06-23 15:08:33]   Fixed RULE-095: '/dashboard/tickets' -> '/dashboard/tickets#new-ticket-panel'
+[2026-06-23 15:08:33]   Fixed RULE-096: '/dashboard/tickets' -> '/dashboard/contact'
+[2026-06-23 15:08:33] Total rules fixed: 6
+[2026-06-23 15:08:33] ✅ Patched file saved: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\guidelines_parsed.json
+[2026-06-23 15:08:48] Loading guidelines_parsed.json for second round of fixes...
+[2026-06-23 15:08:48]   Fixed RULE-027: expected_text_content 'Search' -> 'Search'
+[2026-06-23 15:08:48]   Removed RULE-086: 'Support Tickets' is the Section 11 page title (already checked by RULE-088), not the Section 4 sidebar nav label which is simply 'Tickets'
+[2026-06-23 15:08:48] Total rules fixed: 1
+[2026-06-23 15:08:48] Total rules removed: 1
+[2026-06-23 15:08:48] ✅ Patched file saved: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\guidelines_parsed.json
+[2026-06-23 15:08:48]    Final rule count: 116

@@ -1,0 +1,84 @@
+[2026-06-23 10:38:29] Reading Groq API key...
+[2026-06-23 10:38:30] API key loaded ✅
+[2026-06-23 10:38:30] Reading PDF: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\WaiverPro-User-Guidelines-WITH-DISCREPANCIES.pdf
+[2026-06-23 10:38:30]   Extracted page 1/27 -> Cover
+[2026-06-23 10:38:30]   Extracted page 2/27 -> TOC
+[2026-06-23 10:38:30]   Extracted page 3/27 -> Section 1
+[2026-06-23 10:38:30]   Extracted page 4/27 -> Section 2
+[2026-06-23 10:38:30]   Extracted page 5/27 -> Section 2
+[2026-06-23 10:38:30]   Extracted page 6/27 -> Section 3
+[2026-06-23 10:38:30]   Extracted page 7/27 -> Section 4
+[2026-06-23 10:38:30]   Extracted page 8/27 -> Section 4
+[2026-06-23 10:38:30]   Extracted page 9/27 -> Section 5
+[2026-06-23 10:38:30]   Extracted page 10/27 -> Section 5
+[2026-06-23 10:38:30]   Extracted page 11/27 -> Section 6
+[2026-06-23 10:38:30]   Extracted page 12/27 -> Section 6
+[2026-06-23 10:38:30]   Extracted page 13/27 -> Section 7
+[2026-06-23 10:38:30]   Extracted page 14/27 -> Section 7
+[2026-06-23 10:38:30]   Extracted page 15/27 -> Section 8
+[2026-06-23 10:38:30]   Extracted page 16/27 -> Section 8
+[2026-06-23 10:38:30]   Extracted page 17/27 -> Section 9
+[2026-06-23 10:38:30]   Extracted page 18/27 -> Section 10
+[2026-06-23 10:38:30]   Extracted page 19/27 -> Section 11 FAQs
+[2026-06-23 10:38:30]   Extracted page 20/27 -> Section 11 Tickets
+[2026-06-23 10:38:30]   Extracted page 21/27 -> Section 11 Tickets
+[2026-06-23 10:38:30]   Extracted page 22/27 -> Section 11 Contact
+[2026-06-23 10:38:30]   Extracted page 23/27 -> Section 12
+[2026-06-23 10:38:30]   Extracted page 24/27 -> Section 12
+[2026-06-23 10:38:30]   Extracted page 25/27 -> Section 13 Privacy
+[2026-06-23 10:38:30]   Extracted page 26/27 -> Section 13 Terms
+[2026-06-23 10:38:30]   Extracted page 27/27 -> Section 14
+[2026-06-23 10:38:30] PDF extraction complete. Total pages: 27 ✅
+[2026-06-23 10:38:30] Split into 17 section-tagged chunks for processing ✅
+[2026-06-23 10:38:30] Sending chunk 1/17 [Section 1] to Groq AI...
+[2026-06-23 10:38:31]   Chunk 1: extracted 8 rules ✅
+[2026-06-23 10:38:32] Sending chunk 2/17 [Section 2] to Groq AI...
+[2026-06-23 10:38:39]   Chunk 2: extracted 8 rules ✅
+[2026-06-23 10:38:40] Sending chunk 3/17 [Section 3] to Groq AI...
+[2026-06-23 10:39:12]   Chunk 3: extracted 4 rules ✅
+[2026-06-23 10:39:13] Sending chunk 4/17 [Section 4] to Groq AI...
+[2026-06-23 10:39:15]   Chunk 4: extracted 16 rules ✅
+[2026-06-23 10:39:16] Sending chunk 5/17 [Section 5] to Groq AI...
+[2026-06-23 10:39:24]   Chunk 5: extracted 24 rules ✅
+[2026-06-23 10:39:25] Sending chunk 6/17 [Section 6] to Groq AI...
+[2026-06-23 10:39:30]   Chunk 6: extracted 10 rules ✅
+[2026-06-23 10:39:31] Sending chunk 7/17 [Section 7] to Groq AI...
+[2026-06-23 10:39:37]   Chunk 7: extracted 14 rules ✅
+[2026-06-23 10:39:38] Sending chunk 8/17 [Section 8] to Groq AI...
+[2026-06-23 10:39:41]   Chunk 8: extracted 10 rules ✅
+[2026-06-23 10:39:42] Sending chunk 9/17 [Section 9] to Groq AI...
+[2026-06-23 10:39:49]   Chunk 9: unexpected format, skipping ⚠️
+[2026-06-23 10:39:50] Sending chunk 10/17 [Section 10] to Groq AI...
+[2026-06-23 10:39:54]   Chunk 10: extracted 8 rules ✅
+[2026-06-23 10:39:55] Sending chunk 11/17 [Section 11 FAQs] to Groq AI...
+[2026-06-23 10:39:57]   Chunk 11: extracted 3 rules ✅
+[2026-06-23 10:39:58] Sending chunk 12/17 [Section 11 Tickets] to Groq AI...
+[2026-06-23 10:39:59]   Chunk 12: extracted 11 rules ✅
+[2026-06-23 10:40:00] Sending chunk 13/17 [Section 11 Contact] to Groq AI...
+[2026-06-23 10:40:05]   Chunk 13: extracted 5 rules ✅
+[2026-06-23 10:40:06] Sending chunk 14/17 [Section 12] to Groq AI...
+[2026-06-23 10:40:08]   Chunk 14: extracted 13 rules ✅
+[2026-06-23 10:40:09] Sending chunk 15/17 [Section 13 Privacy] to Groq AI...
+[2026-06-23 10:40:13]   Chunk 15: extracted 3 rules ✅
+[2026-06-23 10:40:14] Sending chunk 16/17 [Section 13 Terms] to Groq AI...
+[2026-06-23 10:40:16]   Chunk 16: extracted 2 rules ✅
+[2026-06-23 10:40:17] Sending chunk 17/17 [Section 14] to Groq AI...
+[2026-06-23 10:40:20]   Chunk 17: extracted 30 rules ✅
+[2026-06-23 10:40:21] Dropped 48 rules with no dedicated live page (NO_URL sections) ⚠️
+[2026-06-23 10:40:21] Deduplication: 121 → 120 unique rules ✅
+[2026-06-23 10:40:21] 
+✅ Done! 120 rules saved to: D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\guidelines_parsed.json
+[2026-06-23 10:40:21] 
+📊 Rules per URL:
+[2026-06-23 10:40:21]    /: 8 rules
+[2026-06-23 10:40:21]    /dashboard/action-items: 10 rules
+[2026-06-23 10:40:21]    /dashboard/announcements: 8 rules
+[2026-06-23 10:40:21]    /dashboard/contact: 5 rules
+[2026-06-23 10:40:21]    /dashboard/facilities: 14 rules
+[2026-06-23 10:40:21]    /dashboard/faqs: 3 rules
+[2026-06-23 10:40:21]    /dashboard/my-applications: 39 rules
+[2026-06-23 10:40:21]    /dashboard/settings: 13 rules
+[2026-06-23 10:40:21]    /dashboard/tickets: 11 rules
+[2026-06-23 10:40:21]    /login: 4 rules
+[2026-06-23 10:40:21]    /privacy: 3 rules
+[2026-06-23 10:40:21]    /terms: 2 rules

@@ -1,0 +1,86 @@
+[2026-06-23 11:01:56] ============================================================
+[2026-06-23 11:01:56] Starting WaiverPro UI Extraction
+[2026-06-23 11:01:56] ============================================================
+[2026-06-23 11:02:00] 
+Visiting: landing (https://white-cliff-0bca3ed00.1.azurestaticapps.net/)
+[2026-06-23 11:02:13]   Skeletons cleared ✅ (networkidle: 11.11s, skeleton-clear: 0.02s)
+[2026-06-23 11:02:15]   Screenshot saved: landing.png ✅
+[2026-06-23 11:02:15]   Elements extracted: 33 ✅
+[2026-06-23 11:02:15] 
+Visiting: login (https://white-cliff-0bca3ed00.1.azurestaticapps.net/login)
+[2026-06-23 11:02:16]   Skeletons cleared ✅ (networkidle: 0.78s, skeleton-clear: 0.02s)
+[2026-06-23 11:02:18]   Screenshot saved: login.png ✅
+[2026-06-23 11:02:18]   Elements extracted: 8 ✅
+[2026-06-23 11:02:18] Logging in...
+[2026-06-23 11:02:21] Login successful ✅
+[2026-06-23 11:02:21] 
+Visiting: my_applications (https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications)
+[2026-06-23 11:02:33]   Network didn't fully idle in time, continuing ⚠️
+[2026-06-23 11:02:34]   Skeletons cleared ✅ (networkidle: 12.01s, skeleton-clear: 1.09s)
+[2026-06-23 11:02:42]   Screenshot saved: my_applications.png ✅
+[2026-06-23 11:02:42]   Elements extracted: 106 ✅
+[2026-06-23 11:02:42] 
+Visiting: facilities (https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/facilities)
+[2026-06-23 11:02:47]   Skeletons cleared ✅ (networkidle: 4.3s, skeleton-clear: 0.03s)
+[2026-06-23 11:02:52]   Screenshot saved: facilities.png ✅
+[2026-06-23 11:02:52]   Elements extracted: 103 ✅
+[2026-06-23 11:02:52] 
+Visiting: action_items (https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/action-items)
+[2026-06-23 11:02:54]   Skeletons cleared ✅ (networkidle: 1.46s, skeleton-clear: 0.03s)
+[2026-06-23 11:02:59]   Screenshot saved: action_items.png ✅
+[2026-06-23 11:02:59]   Elements extracted: 87 ✅
+[2026-06-23 11:02:59] 
+Visiting: user_management (https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/user-management)
+[2026-06-23 11:03:02]   Skeletons cleared ✅ (networkidle: 2.07s, skeleton-clear: 0.04s)
+[2026-06-23 11:03:06]   Screenshot saved: user_management.png ✅
+[2026-06-23 11:03:06]   Elements extracted: 59 ✅
+[2026-06-23 11:03:06] 
+Visiting: announcements (https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/announcements)
+[2026-06-23 11:03:08]   Skeletons cleared ✅ (networkidle: 1.89s, skeleton-clear: 0.04s)
+[2026-06-23 11:03:12]   Screenshot saved: announcements.png ✅
+[2026-06-23 11:03:12]   Elements extracted: 51 ✅
+[2026-06-23 11:03:12] 
+Visiting: settings (https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/settings)
+[2026-06-23 11:03:14]   Skeletons cleared ✅ (networkidle: 1.39s, skeleton-clear: 0.03s)
+[2026-06-23 11:03:18]   Screenshot saved: settings.png ✅
+[2026-06-23 11:03:18]   Elements extracted: 63 ✅
+[2026-06-23 11:03:18] 
+Visiting: faqs (https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/faqs)
+[2026-06-23 11:03:20]   Skeletons cleared ✅ (networkidle: 1.53s, skeleton-clear: 0.02s)
+[2026-06-23 11:03:25]   Screenshot saved: faqs.png ✅
+[2026-06-23 11:03:25]   Elements extracted: 46 ✅
+[2026-06-23 11:03:25] 
+Visiting: tickets (https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/tickets)
+[2026-06-23 11:03:27]   Skeletons cleared ✅ (networkidle: 2.46s, skeleton-clear: 0.03s)
+[2026-06-23 11:03:31]   Screenshot saved: tickets.png ✅
+[2026-06-23 11:03:31]   Elements extracted: 105 ✅
+[2026-06-23 11:03:37]   New Ticket panel screenshot saved: tickets_new_ticket_panel.png ✅
+[2026-06-23 11:03:37]   New Ticket panel elements extracted: 128 ✅
+[2026-06-23 11:03:39] 
+Visiting: contact (https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/contact)
+[2026-06-23 11:03:42]   Skeletons cleared ✅ (networkidle: 1.84s, skeleton-clear: 0.02s)
+[2026-06-23 11:03:46]   Screenshot saved: contact.png ✅
+[2026-06-23 11:03:46]   Elements extracted: 50 ✅
+[2026-06-23 11:03:46] 
+Visiting: privacy (https://white-cliff-0bca3ed00.1.azurestaticapps.net/privacy)
+[2026-06-23 11:03:47]   Skeletons cleared ✅ (networkidle: 0.59s, skeleton-clear: 0.03s)
+[2026-06-23 11:03:51]   Screenshot saved: privacy.png ✅
+[2026-06-23 11:03:51]   Elements extracted: 31 ✅
+[2026-06-23 11:03:51] 
+Visiting: terms (https://white-cliff-0bca3ed00.1.azurestaticapps.net/terms)
+[2026-06-23 11:03:52]   Skeletons cleared ✅ (networkidle: 0.65s, skeleton-clear: 0.02s)
+[2026-06-23 11:03:57]   Screenshot saved: terms.png ✅
+[2026-06-23 11:03:57]   Elements extracted: 48 ✅
+[2026-06-23 11:03:57] 
+Browser closed ✅
+[2026-06-23 11:03:57] 
+✅ Extraction complete!
+[2026-06-23 11:03:57]    Pages visited : 14 / 13
+[2026-06-23 11:03:57]    Total elements: 918
+[2026-06-23 11:03:57]    Saved to      : D:\STUDIES\Internship\Vikas Anna\Assignment\Testing\2_extraction\json_data\live_ui_extracted.json
+[2026-06-23 11:03:57] 
+⏱  Load timing summary (across 14 pages):
+[2026-06-23 11:03:57]    Network-idle wait  -> max: 12.01s | avg: 3.01s
+[2026-06-23 11:03:57]    Skeleton-clear wait -> max: 1.09s | avg: 0.1s
+[2026-06-23 11:03:57]    Slowest page: my_applications (networkidle: 12.01s, skeleton: 1.09s)
+[2026-06-23 11:03:57]    💡 Suggested timeout: set wait limits ~20-30% above the max above to be safe.
