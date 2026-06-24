@@ -227,7 +227,6 @@ Every extracted/compared record supports the following schema, with missing fiel
 
 - **Rebalance the post-processor toward catching bugs, not just clearing flags** — add rules whose purpose is to *raise* confidence in a flag (e.g. cross-checking a flagged rule against multiple independent signals) rather than having almost every rule act as a flag-suppressor.
 - **Replace Rule G's arbitrary length threshold** with a more principled check — e.g. requiring the *additive* portion to be clearly supplementary (a trailing clause) rather than just "longer by more than 3 characters."
-- **Add screenshot capture for every flagged discrepancy**, wiring up the existing but unused `screenshot_path` field and `screenshots_flagged/` folder, so visual evidence accompanies every reported mismatch as the assignment specifies.
 - **Replace the hardcoded PAGE_TO_SECTION dictionary** with a parser that reads the PDF's embedded bookmark/outline structure, so the pipeline survives guideline document updates without manual remapping.
 - **Add a confidence score per rule** from the AI comparison step, so the post-processor can apply stricter thresholds to low-confidence flags instead of treating every AI verdict as equally reliable input to the correction rules.
 - **Move the Groq API key out of a plaintext file** into an environment variable or secrets manager.
